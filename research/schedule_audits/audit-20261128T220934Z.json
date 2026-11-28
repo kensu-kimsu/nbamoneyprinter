@@ -1,0 +1,49 @@
+{
+  "audited_at_utc": "2026-11-28T22:09:34.978246+00:00",
+  "scheduled_future_games": 4,
+  "predicted_future_games": 4,
+  "missing_predictions": [],
+  "predictions_not_on_future_slate": [
+    "401910051",
+    "401910052",
+    "401910053",
+    "401910054",
+    "401910055",
+    "401910056",
+    "401910057",
+    "401910058",
+    "401910059",
+    "401910060"
+  ],
+  "matched_h2h_games": [],
+  "missing_or_stale_h2h_odds": [
+    {
+      "game_id": "401910047",
+      "home": "Charlotte Hornets",
+      "away": "Brooklyn Nets",
+      "tipoff_utc": "2026-11-28T23:00:00+00:00"
+    },
+    {
+      "game_id": "401910048",
+      "home": "Chicago Bulls",
+      "away": "Indiana Pacers",
+      "tipoff_utc": "2026-11-29T01:00:00+00:00"
+    },
+    {
+      "game_id": "401910049",
+      "home": "Milwaukee Bucks",
+      "away": "Oklahoma City Thunder",
+      "tipoff_utc": "2026-11-29T01:00:00+00:00"
+    },
+    {
+      "game_id": "401910050",
+      "home": "Houston Rockets",
+      "away": "Philadelphia 76ers",
+      "tipoff_utc": "2026-11-29T01:30:00+00:00"
+    }
+  ],
+  "complete_prediction_coverage": false,
+  "complete_odds_coverage": false,
+  "note": "H2H over/under side mapping is unverified; matched market does not authorize a bet.",
+  "prediction_file": "predictions-20261128T220729Z.json"
+}
