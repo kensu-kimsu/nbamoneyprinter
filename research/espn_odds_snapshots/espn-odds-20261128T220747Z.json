@@ -1,0 +1,74 @@
+{
+  "captured_at_utc": "2026-11-28T22:07:47.959553+00:00",
+  "date_us_eastern": "2026-11-28",
+  "scheduled_future_games": 4,
+  "games_with_verified_team_side_odds": 4,
+  "games": [
+    {
+      "game_id": "401910047",
+      "home": "Charlotte Hornets",
+      "away": "Brooklyn Nets",
+      "tipoff_utc": "2026-11-28T23:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.380228,
+          "away_decimal": 3.16,
+          "home_american": -263,
+          "away_american": 216
+        }
+      ]
+    },
+    {
+      "game_id": "401910048",
+      "home": "Chicago Bulls",
+      "away": "Indiana Pacers",
+      "tipoff_utc": "2026-11-29T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 2.02,
+          "away_decimal": 1.833333,
+          "home_american": 102,
+          "away_american": -120
+        }
+      ]
+    },
+    {
+      "game_id": "401910049",
+      "home": "Milwaukee Bucks",
+      "away": "Oklahoma City Thunder",
+      "tipoff_utc": "2026-11-29T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 5.67,
+          "away_decimal": 1.15625,
+          "home_american": 467,
+          "away_american": -640
+        }
+      ]
+    },
+    {
+      "game_id": "401910050",
+      "home": "Houston Rockets",
+      "away": "Philadelphia 76ers",
+      "tipoff_utc": "2026-11-29T01:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.16129,
+          "away_decimal": 5.58,
+          "home_american": -620,
+          "away_american": 458
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}
