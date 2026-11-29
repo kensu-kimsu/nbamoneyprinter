@@ -1,0 +1,104 @@
+{
+  "captured_at_utc": "2026-11-29T22:08:31.755051+00:00",
+  "date_us_eastern": "2026-11-29",
+  "scheduled_future_games": 6,
+  "games_with_verified_team_side_odds": 6,
+  "games": [
+    {
+      "game_id": "401910055",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "tipoff_utc": "2026-11-29T23:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.558659,
+          "away_decimal": 2.5,
+          "home_american": -179,
+          "away_american": 150
+        }
+      ]
+    },
+    {
+      "game_id": "401910056",
+      "home": "New York Knicks",
+      "away": "Atlanta Hawks",
+      "tipoff_utc": "2026-11-29T23:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.460829,
+          "away_decimal": 2.8,
+          "home_american": -217,
+          "away_american": 180
+        }
+      ]
+    },
+    {
+      "game_id": "401910057",
+      "home": "Toronto Raptors",
+      "away": "Denver Nuggets",
+      "tipoff_utc": "2026-11-29T23:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 2.21,
+          "away_decimal": 1.699301,
+          "home_american": 121,
+          "away_american": -143
+        }
+      ]
+    },
+    {
+      "game_id": "401910058",
+      "home": "Portland Trail Blazers",
+      "away": "New Orleans Pelicans",
+      "tipoff_utc": "2026-11-29T23:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.179856,
+          "away_decimal": 5.18,
+          "home_american": -556,
+          "away_american": 418
+        }
+      ]
+    },
+    {
+      "game_id": "401910059",
+      "home": "Golden State Warriors",
+      "away": "LA Clippers",
+      "tipoff_utc": "2026-11-30T01:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.645161,
+          "away_decimal": 2.3,
+          "home_american": -155,
+          "away_american": 130
+        }
+      ]
+    },
+    {
+      "game_id": "401910060",
+      "home": "Sacramento Kings",
+      "away": "Minnesota Timberwolves",
+      "tipoff_utc": "2026-11-30T02:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 4.01,
+          "away_decimal": 1.263158,
+          "home_american": 301,
+          "away_american": -380
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}
