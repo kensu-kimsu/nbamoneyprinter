@@ -173,11 +173,11 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401909334,2026-11-28T02:30:00+00:00,Denver Nuggets,Denver Nuggets,final,Draft Kings,2026-11-26T23:47:49.304103+00:00,1.228311,0.86,0.20,86.55,won
 401909335,2026-11-28T02:30:00+00:00,LA Clippers,New Orleans Pelicans,final,Draft Kings,2026-11-26T23:47:49.304103+00:00,1.617284,0.87,-0.87,85.68,lost
 401909336,2026-11-28T02:30:00+00:00,Portland Trail Blazers,Portland Trail Blazers,final,Draft Kings,2026-11-26T23:47:49.304103+00:00,1.290698,0.86,0.25,85.93,won
-401910046,2026-11-28T22:00:00+00:00,Orlando Magic,,awaiting_final,,,,,,,unpriced
-401910047,2026-11-28T23:00:00+00:00,Brooklyn Nets,,awaiting_final,DraftKings,2026-11-28T22:07:47.959553+00:00,3.16,,,,awaiting_final
-401910048,2026-11-29T01:00:00+00:00,Chicago Bulls,,scheduled,DraftKings,2026-11-28T22:07:47.959553+00:00,2.02,,,,awaiting_final
-401910049,2026-11-29T01:00:00+00:00,Oklahoma City Thunder,,scheduled,DraftKings,2026-11-28T22:07:47.959553+00:00,1.15625,,,,awaiting_final
-401910050,2026-11-29T01:30:00+00:00,Houston Rockets,,scheduled,DraftKings,2026-11-28T22:07:47.959553+00:00,1.16129,,,,awaiting_final
+401910046,2026-11-28T22:00:00+00:00,Orlando Magic,Orlando Magic,final,,,,,,,unpriced
+401910047,2026-11-28T23:00:00+00:00,Brooklyn Nets,Brooklyn Nets,final,DraftKings,2026-11-28T22:07:47.959553+00:00,3.16,0.86,1.86,87.79,won
+401910048,2026-11-29T01:00:00+00:00,Chicago Bulls,,awaiting_final,DraftKings,2026-11-28T22:07:47.959553+00:00,2.02,,,,awaiting_final
+401910049,2026-11-29T01:00:00+00:00,Oklahoma City Thunder,,awaiting_final,DraftKings,2026-11-28T22:07:47.959553+00:00,1.15625,,,,awaiting_final
+401910050,2026-11-29T01:30:00+00:00,Houston Rockets,,awaiting_final,DraftKings,2026-11-28T22:07:47.959553+00:00,1.16129,,,,awaiting_final
 401910054,2026-11-29T20:30:00+00:00,Miami Heat,,scheduled,,,,,,,unpriced
 401910051,2026-11-29T21:00:00+00:00,Memphis Grizzlies,,scheduled,,,,,,,unpriced
 401910052,2026-11-29T21:00:00+00:00,San Antonio Spurs,,scheduled,,,,,,,unpriced
