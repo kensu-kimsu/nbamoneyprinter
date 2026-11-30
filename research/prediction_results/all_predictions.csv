@@ -184,10 +184,10 @@ game_id,game_time_utc,home_team,away_team,predicted_at_utc,predicted_winner,conf
 401910053,2026-11-29T22:00:00+00:00,Utah Jazz,Phoenix Suns,2026-11-28T22:07:29.976590+00:00,Phoenix Suns,0.644618,0.355382,0.644618,Utah Jazz,112,105,final,0,,,
 401910055,2026-11-29T23:00:00+00:00,Detroit Pistons,Orlando Magic,2026-11-28T22:07:29.976590+00:00,Detroit Pistons,0.590939,0.590939,0.409061,Orlando Magic,101,108,final,0,,,
 401910056,2026-11-29T23:00:00+00:00,New York Knicks,Atlanta Hawks,2026-11-28T22:07:29.976590+00:00,Atlanta Hawks,0.513976,0.486024,0.513976,Atlanta Hawks,108,132,final,1,,,
-401910057,2026-11-29T23:00:00+00:00,Toronto Raptors,Denver Nuggets,2026-11-28T22:07:29.976590+00:00,Denver Nuggets,0.636485,0.363515,0.636485,Toronto Raptors,118,105,final,0,Denver Nuggets,open,
+401910057,2026-11-29T23:00:00+00:00,Toronto Raptors,Denver Nuggets,2026-11-28T22:07:29.976590+00:00,Denver Nuggets,0.636485,0.363515,0.636485,Toronto Raptors,118,105,final,0,Denver Nuggets,settled,-0.92
 401910058,2026-11-29T23:00:00+00:00,Portland Trail Blazers,New Orleans Pelicans,2026-11-28T22:07:29.976590+00:00,Portland Trail Blazers,0.775383,0.775383,0.224617,Portland Trail Blazers,112,109,final,1,,,
-401910059,2026-11-30T01:30:00+00:00,Golden State Warriors,LA Clippers,2026-11-28T22:07:29.976590+00:00,Golden State Warriors,0.552853,0.552853,0.447147,,,,awaiting_final,,,,
-401910060,2026-11-30T02:00:00+00:00,Sacramento Kings,Minnesota Timberwolves,2026-11-28T22:07:29.976590+00:00,Minnesota Timberwolves,0.759511,0.240489,0.759511,,,,awaiting_final,,,,
+401910059,2026-11-30T01:30:00+00:00,Golden State Warriors,LA Clippers,2026-11-28T22:07:29.976590+00:00,Golden State Warriors,0.552853,0.552853,0.447147,Golden State Warriors,105,103,final,1,,,
+401910060,2026-11-30T02:00:00+00:00,Sacramento Kings,Minnesota Timberwolves,2026-11-28T22:07:29.976590+00:00,Minnesota Timberwolves,0.759511,0.240489,0.759511,Minnesota Timberwolves,98,116,final,1,,,
 401910061,2026-12-01T00:00:00+00:00,Charlotte Hornets,Washington Wizards,2026-11-29T22:08:15.064957+00:00,Washington Wizards,0.551615,0.448385,0.551615,,,,scheduled,,,,
 401910062,2026-12-01T00:00:00+00:00,Detroit Pistons,Denver Nuggets,2026-11-29T22:08:15.064957+00:00,Denver Nuggets,0.504879,0.495121,0.504879,,,,scheduled,,,,
 401910063,2026-12-01T00:30:00+00:00,Brooklyn Nets,Oklahoma City Thunder,2026-11-29T22:08:15.064957+00:00,Brooklyn Nets,0.522917,0.522917,0.477083,,,,scheduled,,,,
