@@ -9,10 +9,10 @@
     "open_bets": 0
   },
   "all_ai_winners_hypothetical": {
-    "total_predictions": 196,
-    "completed_games": 189,
+    "total_predictions": 215,
+    "completed_games": 196,
     "priced_completed_games": 168,
-    "completed_games_without_verified_odds": 21,
+    "completed_games_without_verified_odds": 28,
     "wins": 108,
     "losses": 60,
     "profit_aud": -11.3,
