@@ -1,0 +1,309 @@
+{
+  "generated_at_utc": "2026-12-01T05:44:26.753641+00:00",
+  "odds_captured_at_utc": "2026-12-01T05:44:26.580893+00:00",
+  "min_ev_pct": 8,
+  "min_model_probability_pct": 60,
+  "max_decimal_odds": 2.0,
+  "bankroll_aud": 91.07,
+  "available_exposure_aud": 4.55,
+  "category_counts": {
+    "current_priced_slate": 8,
+    "upcoming": 11
+  },
+  "decision_reasons": {
+    "model_confidence_below_60_percent": 6,
+    "below_8_percent_ev": 2,
+    "not_in_current_odds_slate": 11
+  },
+  "decisions": [
+    {
+      "game_id": "401910068",
+      "game": "Indiana Pacers @ Cleveland Cavaliers",
+      "game_time_utc": "2026-12-02T00:00:00+00:00",
+      "predicted_winner": "Cleveland Cavaliers",
+      "model_win_probability": 0.573167,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.675676,
+        "expected_value_pct": -3.956
+      },
+      "best_ev_quote": {
+        "selection": "Cleveland Cavaliers",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.675676,
+        "model_probability": 0.573167,
+        "expected_value_pct": -3.956
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910069",
+      "game": "Memphis Grizzlies @ Philadelphia 76ers",
+      "game_time_utc": "2026-12-02T00:00:00+00:00",
+      "predicted_winner": "Memphis Grizzlies",
+      "model_win_probability": 0.580314,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 2.8,
+        "expected_value_pct": 62.488
+      },
+      "best_ev_quote": {
+        "selection": "Memphis Grizzlies",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 2.8,
+        "model_probability": 0.580314,
+        "expected_value_pct": 62.488
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910070",
+      "game": "Atlanta Hawks @ Miami Heat",
+      "game_time_utc": "2026-12-02T00:30:00+00:00",
+      "predicted_winner": "Miami Heat",
+      "model_win_probability": 0.578138,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.769231,
+        "expected_value_pct": 2.286
+      },
+      "best_ev_quote": {
+        "selection": "Miami Heat",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.769231,
+        "model_probability": 0.578138,
+        "expected_value_pct": 2.286
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910071",
+      "game": "New York Knicks @ Chicago Bulls",
+      "game_time_utc": "2026-12-02T01:00:00+00:00",
+      "predicted_winner": "Chicago Bulls",
+      "model_win_probability": 0.561775,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 3.47,
+        "expected_value_pct": 94.936
+      },
+      "best_ev_quote": {
+        "selection": "Chicago Bulls",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 3.47,
+        "model_probability": 0.561775,
+        "expected_value_pct": 94.936
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910072",
+      "game": "Toronto Raptors @ Houston Rockets",
+      "game_time_utc": "2026-12-02T01:30:00+00:00",
+      "predicted_winner": "Houston Rockets",
+      "model_win_probability": 0.731103,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.401606,
+        "expected_value_pct": 2.472
+      },
+      "best_ev_quote": {
+        "selection": "Houston Rockets",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.401606,
+        "model_probability": 0.731103,
+        "expected_value_pct": 2.472
+      },
+      "reason": "below_8_percent_ev",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910073",
+      "game": "LA Clippers @ Phoenix Suns",
+      "game_time_utc": "2026-12-02T02:00:00+00:00",
+      "predicted_winner": "Phoenix Suns",
+      "model_win_probability": 0.720391,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.408163,
+        "expected_value_pct": 1.443
+      },
+      "best_ev_quote": {
+        "selection": "Phoenix Suns",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.408163,
+        "model_probability": 0.720391,
+        "expected_value_pct": 1.443
+      },
+      "reason": "below_8_percent_ev",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910075",
+      "game": "Utah Jazz @ Golden State Warriors",
+      "game_time_utc": "2026-12-02T03:00:00+00:00",
+      "predicted_winner": "Golden State Warriors",
+      "model_win_probability": 0.520459,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.617284,
+        "expected_value_pct": -15.827
+      },
+      "best_ev_quote": {
+        "selection": "Utah Jazz",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 2.36,
+        "model_probability": 0.479541,
+        "expected_value_pct": 13.172
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910074",
+      "game": "Minnesota Timberwolves @ Portland Trail Blazers",
+      "game_time_utc": "2026-12-02T04:00:00+00:00",
+      "predicted_winner": "Portland Trail Blazers",
+      "model_win_probability": 0.514304,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.70922,
+        "expected_value_pct": -12.094
+      },
+      "best_ev_quote": {
+        "selection": "Minnesota Timberwolves",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 2.19,
+        "model_probability": 0.485696,
+        "expected_value_pct": 6.367
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910076",
+      "game": "Memphis Grizzlies @ Detroit Pistons",
+      "game_time_utc": "2026-12-03T00:00:00+00:00",
+      "predicted_winner": "Memphis Grizzlies",
+      "model_win_probability": 0.583297,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910077",
+      "game": "Denver Nuggets @ Philadelphia 76ers",
+      "game_time_utc": "2026-12-03T00:00:00+00:00",
+      "predicted_winner": "Philadelphia 76ers",
+      "model_win_probability": 0.557439,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910078",
+      "game": "Charlotte Hornets @ Boston Celtics",
+      "game_time_utc": "2026-12-03T00:30:00+00:00",
+      "predicted_winner": "Boston Celtics",
+      "model_win_probability": 0.643383,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910079",
+      "game": "Orlando Magic @ Dallas Mavericks",
+      "game_time_utc": "2026-12-03T01:00:00+00:00",
+      "predicted_winner": "Orlando Magic",
+      "model_win_probability": 0.55181,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910080",
+      "game": "New York Knicks @ Milwaukee Bucks",
+      "game_time_utc": "2026-12-03T01:00:00+00:00",
+      "predicted_winner": "New York Knicks",
+      "model_win_probability": 0.574332,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910081",
+      "game": "Los Angeles Lakers @ New Orleans Pelicans",
+      "game_time_utc": "2026-12-03T01:00:00+00:00",
+      "predicted_winner": "Los Angeles Lakers",
+      "model_win_probability": 0.641136,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910082",
+      "game": "Brooklyn Nets @ Oklahoma City Thunder",
+      "game_time_utc": "2026-12-03T01:00:00+00:00",
+      "predicted_winner": "Oklahoma City Thunder",
+      "model_win_probability": 0.573505,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910085",
+      "game": "Indiana Pacers @ Atlanta Hawks",
+      "game_time_utc": "2026-12-03T01:00:00+00:00",
+      "predicted_winner": "Atlanta Hawks",
+      "model_win_probability": 0.716642,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910088",
+      "game": "Toronto Raptors @ San Antonio Spurs",
+      "game_time_utc": "2026-12-03T01:00:00+00:00",
+      "predicted_winner": "San Antonio Spurs",
+      "model_win_probability": 0.703903,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910083",
+      "game": "Sacramento Kings @ Phoenix Suns",
+      "game_time_utc": "2026-12-03T02:00:00+00:00",
+      "predicted_winner": "Phoenix Suns",
+      "model_win_probability": 0.759005,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910084",
+      "game": "Minnesota Timberwolves @ LA Clippers",
+      "game_time_utc": "2026-12-03T03:30:00+00:00",
+      "predicted_winner": "Minnesota Timberwolves",
+      "model_win_probability": 0.720599,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    }
+  ]
+}
