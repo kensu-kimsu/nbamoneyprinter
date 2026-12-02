@@ -195,13 +195,13 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401910065,2026-12-01T01:00:00+00:00,Dallas Mavericks,Boston Celtics,final,,,,,,,unpriced
 401910066,2026-12-01T01:00:00+00:00,San Antonio Spurs,Milwaukee Bucks,final,,,,,,,unpriced
 401910067,2026-12-01T03:00:00+00:00,New Orleans Pelicans,New Orleans Pelicans,final,,,,,,,unpriced
-401910068,2026-12-02T00:00:00+00:00,Cleveland Cavaliers,,scheduled,DraftKings,2026-12-01T05:44:26.580893+00:00,1.675676,,,,awaiting_final
-401910069,2026-12-02T00:00:00+00:00,Memphis Grizzlies,,scheduled,DraftKings,2026-12-01T05:44:26.580893+00:00,2.8,,,,awaiting_final
-401910070,2026-12-02T00:30:00+00:00,Miami Heat,,scheduled,DraftKings,2026-12-01T05:44:26.580893+00:00,1.769231,,,,awaiting_final
-401910071,2026-12-02T01:00:00+00:00,Chicago Bulls,,scheduled,DraftKings,2026-12-01T05:44:26.580893+00:00,3.47,,,,awaiting_final
-401910072,2026-12-02T01:30:00+00:00,Houston Rockets,,scheduled,DraftKings,2026-12-01T05:44:26.580893+00:00,1.401606,,,,awaiting_final
-401910073,2026-12-02T02:00:00+00:00,Phoenix Suns,,scheduled,DraftKings,2026-12-01T05:44:26.580893+00:00,1.408163,,,,awaiting_final
-401910075,2026-12-02T03:00:00+00:00,Golden State Warriors,,scheduled,DraftKings,2026-12-01T05:44:26.580893+00:00,1.617284,,,,awaiting_final
+401910068,2026-12-02T00:00:00+00:00,Cleveland Cavaliers,Indiana Pacers,final,DraftKings,2026-12-01T05:44:26.580893+00:00,1.675676,0.89,-0.89,87.81,lost
+401910069,2026-12-02T00:00:00+00:00,Memphis Grizzlies,Philadelphia 76ers,final,DraftKings,2026-12-01T05:44:26.580893+00:00,2.8,0.88,-0.88,86.93,lost
+401910070,2026-12-02T00:30:00+00:00,Miami Heat,Miami Heat,final,DraftKings,2026-12-01T05:44:26.580893+00:00,1.769231,0.87,0.67,87.60,won
+401910071,2026-12-02T01:00:00+00:00,Chicago Bulls,,awaiting_final,DraftKings,2026-12-01T05:44:26.580893+00:00,3.47,,,,awaiting_final
+401910072,2026-12-02T01:30:00+00:00,Houston Rockets,,awaiting_final,DraftKings,2026-12-01T05:44:26.580893+00:00,1.401606,,,,awaiting_final
+401910073,2026-12-02T02:00:00+00:00,Phoenix Suns,,awaiting_final,DraftKings,2026-12-01T05:44:26.580893+00:00,1.408163,,,,awaiting_final
+401910075,2026-12-02T03:00:00+00:00,Golden State Warriors,,awaiting_final,DraftKings,2026-12-01T05:44:26.580893+00:00,1.617284,,,,awaiting_final
 401910074,2026-12-02T04:00:00+00:00,Portland Trail Blazers,,scheduled,DraftKings,2026-12-01T05:44:26.580893+00:00,1.70922,,,,awaiting_final
 401910076,2026-12-03T00:00:00+00:00,Memphis Grizzlies,,scheduled,,,,,,,unpriced
 401910077,2026-12-03T00:00:00+00:00,Philadelphia 76ers,,scheduled,,,,,,,unpriced
