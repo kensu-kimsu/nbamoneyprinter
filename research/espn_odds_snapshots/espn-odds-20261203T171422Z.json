@@ -1,0 +1,59 @@
+{
+  "captured_at_utc": "2026-12-03T17:14:22.403915+00:00",
+  "date_us_eastern": "2026-12-03",
+  "scheduled_future_games": 3,
+  "games_with_verified_team_side_odds": 3,
+  "games": [
+    {
+      "game_id": "401910086",
+      "home": "Miami Heat",
+      "away": "Washington Wizards",
+      "tipoff_utc": "2026-12-04T00:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.214133,
+          "away_decimal": 4.6,
+          "home_american": -467,
+          "away_american": 360
+        }
+      ]
+    },
+    {
+      "game_id": "401910087",
+      "home": "Chicago Bulls",
+      "away": "Cleveland Cavaliers",
+      "tipoff_utc": "2026-12-04T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 2.36,
+          "away_decimal": 1.617284,
+          "home_american": 136,
+          "away_american": -162
+        }
+      ]
+    },
+    {
+      "game_id": "401910089",
+      "home": "Portland Trail Blazers",
+      "away": "Utah Jazz",
+      "tipoff_utc": "2026-12-04T03:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.236407,
+          "away_decimal": 4.31,
+          "home_american": -423,
+          "away_american": 331
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}

@@ -1,0 +1,105 @@
+{
+  "generated_at_utc": "2026-12-03T17:14:22.531105+00:00",
+  "odds_captured_at_utc": "2026-12-03T17:14:22.403915+00:00",
+  "min_ev_pct": 8,
+  "min_model_probability_pct": 60,
+  "max_decimal_odds": 2.0,
+  "bankroll_aud": 91.07,
+  "available_exposure_aud": 4.55,
+  "category_counts": {
+    "current_priced_slate": 3,
+    "upcoming": 2
+  },
+  "decision_reasons": {
+    "below_8_percent_ev": 2,
+    "odds_above_2_decimal": 1,
+    "not_in_current_odds_slate": 2
+  },
+  "decisions": [
+    {
+      "game_id": "401910086",
+      "game": "Washington Wizards @ Miami Heat",
+      "game_time_utc": "2026-12-04T00:30:00+00:00",
+      "predicted_winner": "Miami Heat",
+      "model_win_probability": 0.77462,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.214133,
+        "expected_value_pct": -5.951
+      },
+      "best_ev_quote": {
+        "selection": "Washington Wizards",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 4.6,
+        "model_probability": 0.22538,
+        "expected_value_pct": 3.675
+      },
+      "reason": "below_8_percent_ev",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910087",
+      "game": "Cleveland Cavaliers @ Chicago Bulls",
+      "game_time_utc": "2026-12-04T01:00:00+00:00",
+      "predicted_winner": "Chicago Bulls",
+      "model_win_probability": 0.655388,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 2.36,
+        "expected_value_pct": 54.672
+      },
+      "best_ev_quote": {
+        "selection": "Chicago Bulls",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 2.36,
+        "model_probability": 0.655388,
+        "expected_value_pct": 54.672
+      },
+      "reason": "odds_above_2_decimal",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910089",
+      "game": "Utah Jazz @ Portland Trail Blazers",
+      "game_time_utc": "2026-12-04T03:00:00+00:00",
+      "predicted_winner": "Portland Trail Blazers",
+      "model_win_probability": 0.61569,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.236407,
+        "expected_value_pct": -23.876
+      },
+      "best_ev_quote": {
+        "selection": "Utah Jazz",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 4.31,
+        "model_probability": 0.38431,
+        "expected_value_pct": 65.638
+      },
+      "reason": "below_8_percent_ev",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401909450",
+      "game": "Philadelphia 76ers @ Atlanta Hawks",
+      "game_time_utc": "2026-12-05T00:00:00+00:00",
+      "predicted_winner": "Philadelphia 76ers",
+      "model_win_probability": 0.534132,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401909451",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "game_time_utc": "2026-12-05T02:30:00+00:00",
+      "predicted_winner": "San Antonio Spurs",
+      "model_win_probability": 0.622222,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    }
+  ]
+}
