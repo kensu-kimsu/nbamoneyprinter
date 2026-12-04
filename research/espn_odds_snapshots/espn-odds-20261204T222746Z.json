@@ -1,0 +1,44 @@
+{
+  "captured_at_utc": "2026-12-04T22:27:46.460726+00:00",
+  "date_us_eastern": "2026-12-04",
+  "scheduled_future_games": 2,
+  "games_with_verified_team_side_odds": 2,
+  "games": [
+    {
+      "game_id": "401909450",
+      "home": "Atlanta Hawks",
+      "away": "Philadelphia 76ers",
+      "tipoff_utc": "2026-12-05T00:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.925926,
+          "away_decimal": 1.909091,
+          "home_american": -108,
+          "away_american": -110
+        }
+      ]
+    },
+    {
+      "game_id": "401909451",
+      "home": "Dallas Mavericks",
+      "away": "San Antonio Spurs",
+      "tipoff_utc": "2026-12-05T02:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 3.63,
+          "away_decimal": 1.30581,
+          "home_american": 263,
+          "away_american": -327
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}

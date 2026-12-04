@@ -1,0 +1,84 @@
+{
+  "generated_at_utc": "2026-12-04T22:27:46.660425+00:00",
+  "odds_captured_at_utc": "2026-12-04T22:27:46.460726+00:00",
+  "min_ev_pct": 8,
+  "min_model_probability_pct": 60,
+  "max_decimal_odds": 2.0,
+  "bankroll_aud": 91.07,
+  "available_exposure_aud": 4.55,
+  "category_counts": {
+    "current_priced_slate": 2,
+    "upcoming": 2
+  },
+  "decision_reasons": {
+    "model_confidence_below_60_percent": 1,
+    "below_8_percent_ev": 1,
+    "not_in_current_odds_slate": 2
+  },
+  "decisions": [
+    {
+      "game_id": "401909450",
+      "game": "Philadelphia 76ers @ Atlanta Hawks",
+      "game_time_utc": "2026-12-05T00:00:00+00:00",
+      "predicted_winner": "Philadelphia 76ers",
+      "model_win_probability": 0.535107,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.909091,
+        "expected_value_pct": 2.157
+      },
+      "best_ev_quote": {
+        "selection": "Philadelphia 76ers",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.909091,
+        "model_probability": 0.535107,
+        "expected_value_pct": 2.157
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401909451",
+      "game": "San Antonio Spurs @ Dallas Mavericks",
+      "game_time_utc": "2026-12-05T02:30:00+00:00",
+      "predicted_winner": "San Antonio Spurs",
+      "model_win_probability": 0.62252,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.30581,
+        "expected_value_pct": -18.711
+      },
+      "best_ev_quote": {
+        "selection": "Dallas Mavericks",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 3.63,
+        "model_probability": 0.37748,
+        "expected_value_pct": 37.025
+      },
+      "reason": "below_8_percent_ev",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401909452",
+      "game": "Boston Celtics @ Detroit Pistons",
+      "game_time_utc": "2026-12-06T00:30:00+00:00",
+      "predicted_winner": "Detroit Pistons",
+      "model_win_probability": 0.573303,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401909453",
+      "game": "Memphis Grizzlies @ Portland Trail Blazers",
+      "game_time_utc": "2026-12-06T03:00:00+00:00",
+      "predicted_winner": "Portland Trail Blazers",
+      "model_win_probability": 0.527955,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "generated_at_utc": "2026-12-04T22:27:30.373997+00:00",
+  "model": "espn-rolling-logistic-v1",
+  "training_games": 342,
+  "fetch_errors": [],
+  "predictions": [
+    {
+      "prediction_id": "espn-baseline-401909450-20261204T222730Z",
+      "game_id": "401909450",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Philadelphia 76ers",
+      "game_time_utc": "2026-12-05T00:00:00+00:00",
+      "predicted_at_utc": "2026-12-04T22:27:30.373997+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.464893,
+      "away_win_probability": 0.535107,
+      "predicted_winner": "Philadelphia 76ers",
+      "feature_values": [
+        -0.20000000000000007,
+        0.024999999999999994,
+        -0.25,
+        1.0,
+        1.0
+      ],
+      "training_games": 342,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401909451-20261204T222730Z",
+      "game_id": "401909451",
+      "home_team": "Dallas Mavericks",
+      "away_team": "San Antonio Spurs",
+      "game_time_utc": "2026-12-05T02:30:00+00:00",
+      "predicted_at_utc": "2026-12-04T22:27:30.373997+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.37748,
+      "away_win_probability": 0.62252,
+      "predicted_winner": "San Antonio Spurs",
+      "feature_values": [
+        -0.19999999999999996,
+        -0.655,
+        -0.33999999999999986,
+        1.0,
+        1.0
+      ],
+      "training_games": 342,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401909452-20261204T222730Z",
+      "game_id": "401909452",
+      "home_team": "Detroit Pistons",
+      "away_team": "Boston Celtics",
+      "game_time_utc": "2026-12-06T00:30:00+00:00",
+      "predicted_at_utc": "2026-12-04T22:27:30.373997+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.573303,
+      "away_win_probability": 0.426697,
+      "predicted_winner": "Detroit Pistons",
+      "feature_values": [
+        0.19999999999999996,
+        -0.025000000000000022,
+        -0.010000000000000675,
+        1.0,
+        1.0
+      ],
+      "training_games": 342,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401909453-20261204T222730Z",
+      "game_id": "401909453",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Memphis Grizzlies",
+      "game_time_utc": "2026-12-06T03:00:00+00:00",
+      "predicted_at_utc": "2026-12-04T22:27:30.373997+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.527955,
+      "away_win_probability": 0.472045,
+      "predicted_winner": "Portland Trail Blazers",
+      "feature_values": [
+        0.0,
+        0.010000000000000009,
+        0.04499999999999993,
+        1.0,
+        1.0
+      ],
+      "training_games": 342,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    }
+  ]
+}
