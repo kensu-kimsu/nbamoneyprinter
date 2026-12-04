@@ -12,9 +12,9 @@
 <text x="72" y="149.0" fill="#8b949e" text-anchor="end" font-family="Arial,sans-serif" font-size="12">97.28</text>
 <line x1="84" x2="972" y1="76.0" y2="76.0" stroke="#30363d"/>
 <text x="72" y="81.0" fill="#8b949e" text-anchor="end" font-family="Arial,sans-serif" font-size="12">101.76</text>
-<polyline fill="none" stroke="#58a6ff" stroke-width="3" stroke-linejoin="round" points="84.0,102.7 113.6,169.3 143.2,176.2 172.8,188.3 202.4,192.0 232.0,205.5 261.6,164.8 291.2,170.6 320.8,196.1 350.4,196.1 380.0,233.9 409.6,261.9 439.2,246.8 468.8,273.5 498.4,277.4 528.0,306.3 557.6,309.4 587.2,322.0 616.8,313.8 646.4,315.5 676.0,309.6 705.6,332.8 735.2,278.8 764.8,278.8 794.4,316.3 824.0,285.8 853.6,274.2 883.2,274.2 912.8,293.1 942.4,290.2 972.0,300.6"/>
+<polyline fill="none" stroke="#58a6ff" stroke-width="3" stroke-linejoin="round" points="84.0,102.7 113.6,169.3 143.2,176.2 172.8,188.3 202.4,192.0 232.0,205.5 261.6,164.8 291.2,170.6 320.8,196.1 350.4,196.1 380.0,233.9 409.6,261.9 439.2,246.8 468.8,273.5 498.4,277.4 528.0,306.3 557.6,309.4 587.2,322.0 616.8,313.8 646.4,315.5 676.0,309.6 705.6,332.8 735.2,278.8 764.8,278.8 794.4,316.3 824.0,285.8 853.6,274.2 883.2,274.2 912.8,293.1 942.4,290.2 972.0,297.5"/>
 <polyline fill="none" stroke="#3fb950" stroke-width="3" stroke-linejoin="round" points="84.0,102.7 113.6,91.2 143.2,122.1 172.8,197.1 202.4,197.1 232.0,197.1 261.6,197.1 291.2,211.4 320.8,211.4 350.4,211.4 380.0,211.4 409.6,199.9 439.2,199.9 468.8,205.8 498.4,195.9 528.0,210.2 557.6,210.2 587.2,210.2 616.8,210.2 646.4,210.2 676.0,210.2 705.6,210.2 735.2,210.2 764.8,210.2 794.4,224.3 824.0,224.3 853.6,238.3 883.2,238.3 912.8,238.3 942.4,238.3 972.0,238.3"/>
-<circle cx="972.0" cy="300.6" r="4" fill="#58a6ff"/>
+<circle cx="972.0" cy="297.5" r="4" fill="#58a6ff"/>
 <circle cx="972.0" cy="238.3" r="4" fill="#3fb950"/>
 <text x="84.0" y="377" text-anchor="middle" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">04 Nov</text>
 <text x="261.6" y="377" text-anchor="middle" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">10 Nov</text>
@@ -23,7 +23,7 @@
 <text x="794.4" y="377" text-anchor="middle" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">28 Nov</text>
 <text x="972.0" y="377" text-anchor="middle" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">04 Dec</text>
 <line x1="84" y1="402" x2="111" y2="402" stroke="#58a6ff" stroke-width="4"/>
-<text x="119" y="407" fill="#c9d1d9" font-family="Arial,sans-serif" font-size="13">All AI picks: A$86.96</text>
+<text x="119" y="407" fill="#c9d1d9" font-family="Arial,sans-serif" font-size="13">All AI picks: A$87.17</text>
 <line x1="380" y1="402" x2="407" y2="402" stroke="#3fb950" stroke-width="4"/>
 <text x="415" y="407" fill="#c9d1d9" font-family="Arial,sans-serif" font-size="13">Filtered EV: A$91.07</text>
 </svg>
