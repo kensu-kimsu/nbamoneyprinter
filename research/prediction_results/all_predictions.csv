@@ -219,3 +219,5 @@ game_id,game_time_utc,home_team,away_team,predicted_at_utc,predicted_winner,conf
 401910089,2026-12-04T03:00:00+00:00,Portland Trail Blazers,Utah Jazz,2026-12-02T13:04:27.408987+00:00,Portland Trail Blazers,0.613479,0.613479,0.386521,Portland Trail Blazers,118,109,final,1,,,
 401909450,2026-12-05T00:00:00+00:00,Atlanta Hawks,Philadelphia 76ers,2026-12-03T17:13:55.409277+00:00,Philadelphia 76ers,0.534132,0.465868,0.534132,,,,scheduled,,,,
 401909451,2026-12-05T02:30:00+00:00,Dallas Mavericks,San Antonio Spurs,2026-12-03T17:13:55.409277+00:00,San Antonio Spurs,0.622222,0.377778,0.622222,,,,scheduled,,,,
+401909452,2026-12-06T00:30:00+00:00,Detroit Pistons,Boston Celtics,2026-12-04T22:27:30.373997+00:00,Detroit Pistons,0.573303,0.573303,0.426697,,,,scheduled,,,,
+401909453,2026-12-06T03:00:00+00:00,Portland Trail Blazers,Memphis Grizzlies,2026-12-04T22:27:30.373997+00:00,Portland Trail Blazers,0.527955,0.527955,0.472045,,,,scheduled,,,,
