@@ -1,0 +1,44 @@
+{
+  "captured_at_utc": "2026-12-05T22:16:55.519267+00:00",
+  "date_us_eastern": "2026-12-05",
+  "scheduled_future_games": 2,
+  "games_with_verified_team_side_odds": 2,
+  "games": [
+    {
+      "game_id": "401909452",
+      "home": "Detroit Pistons",
+      "away": "Boston Celtics",
+      "tipoff_utc": "2026-12-06T00:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "Draft Kings",
+          "home_decimal": 2.71,
+          "away_decimal": 1.487805,
+          "home_american": 171,
+          "away_american": -205
+        }
+      ]
+    },
+    {
+      "game_id": "401909453",
+      "home": "Portland Trail Blazers",
+      "away": "Memphis Grizzlies",
+      "tipoff_utc": "2026-12-06T03:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "Draft Kings",
+          "home_decimal": 1.588235,
+          "away_decimal": 2.42,
+          "home_american": -170,
+          "away_american": 142
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}
