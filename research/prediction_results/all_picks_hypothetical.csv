@@ -220,7 +220,7 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401909450,2026-12-05T00:00:00+00:00,Philadelphia 76ers,Atlanta Hawks,final,DraftKings,2026-12-04T22:27:46.460726+00:00,1.909091,0.87,-0.87,86.30,lost
 401909451,2026-12-05T02:30:00+00:00,San Antonio Spurs,San Antonio Spurs,final,DraftKings,2026-12-04T22:27:46.460726+00:00,1.30581,0.86,0.26,86.56,won
 401909452,2026-12-06T00:30:00+00:00,Detroit Pistons,Boston Celtics,final,Draft Kings,2026-12-05T22:16:55.519267+00:00,2.71,0.87,-0.87,85.69,lost
-401909453,2026-12-06T03:00:00+00:00,Portland Trail Blazers,,awaiting_final,Draft Kings,2026-12-05T22:16:55.519267+00:00,1.588235,,,,awaiting_final
+401909453,2026-12-06T03:00:00+00:00,Portland Trail Blazers,Memphis Grizzlies,final,Draft Kings,2026-12-05T22:16:55.519267+00:00,1.588235,0.86,-0.86,84.83,lost
 401937096,2026-12-06T20:30:00+00:00,Houston Rockets,,scheduled,,,,,,,unpriced
 401937097,2026-12-06T22:00:00+00:00,Utah Jazz,,scheduled,,,,,,,unpriced
 401937098,2026-12-06T23:00:00+00:00,Orlando Magic,,scheduled,,,,,,,unpriced
