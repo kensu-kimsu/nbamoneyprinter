@@ -1,0 +1,44 @@
+{
+  "captured_at_utc": "2026-12-08T04:17:31.833014+00:00",
+  "date_us_eastern": "2026-12-08",
+  "scheduled_future_games": 2,
+  "games_with_verified_team_side_odds": 2,
+  "games": [
+    {
+      "game_id": "401937079",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "tipoff_utc": "2026-12-09T00:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 2.71,
+          "away_decimal": 1.487805,
+          "home_american": 171,
+          "away_american": -205
+        }
+      ]
+    },
+    {
+      "game_id": "401937080",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "tipoff_utc": "2026-12-09T02:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 3.83,
+          "away_decimal": 1.282486,
+          "home_american": 283,
+          "away_american": -354
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}

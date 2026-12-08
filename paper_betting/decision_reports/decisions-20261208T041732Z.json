@@ -1,0 +1,60 @@
+{
+  "generated_at_utc": "2026-12-08T04:17:32.022688+00:00",
+  "odds_captured_at_utc": "2026-12-08T04:17:31.833014+00:00",
+  "min_ev_pct": 8,
+  "min_model_probability_pct": 60,
+  "max_decimal_odds": 2.0,
+  "bankroll_aud": 91.07,
+  "available_exposure_aud": 4.55,
+  "category_counts": {
+    "current_priced_slate": 2
+  },
+  "decision_reasons": {
+    "odds_above_2_decimal": 1,
+    "model_confidence_below_60_percent": 1
+  },
+  "decisions": [
+    {
+      "game_id": "401937079",
+      "game": "Boston Celtics @ Atlanta Hawks",
+      "game_time_utc": "2026-12-09T00:00:00+00:00",
+      "predicted_winner": "Atlanta Hawks",
+      "model_win_probability": 0.620691,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 2.71,
+        "expected_value_pct": 68.207
+      },
+      "best_ev_quote": {
+        "selection": "Atlanta Hawks",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 2.71,
+        "model_probability": 0.620691,
+        "expected_value_pct": 68.207
+      },
+      "reason": "odds_above_2_decimal",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401937080",
+      "game": "San Antonio Spurs @ Memphis Grizzlies",
+      "game_time_utc": "2026-12-09T02:30:00+00:00",
+      "predicted_winner": "San Antonio Spurs",
+      "model_win_probability": 0.533052,
+      "predicted_winner_quote": {
+        "bookmaker": "DraftKings",
+        "decimal_odds": 1.282486,
+        "expected_value_pct": -31.637
+      },
+      "best_ev_quote": {
+        "selection": "Memphis Grizzlies",
+        "bookmaker": "DraftKings",
+        "decimal_odds": 3.83,
+        "model_probability": 0.466948,
+        "expected_value_pct": 78.841
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    }
+  ]
+}
