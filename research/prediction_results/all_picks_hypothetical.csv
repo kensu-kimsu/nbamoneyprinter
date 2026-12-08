@@ -228,7 +228,9 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401937100,2026-12-07T00:00:00+00:00,Minnesota Timberwolves,Minnesota Timberwolves,final,Draft Kings,2026-12-06T22:21:31.769221+00:00,1.324675,0.85,0.28,85.07,won
 401937101,2026-12-07T00:00:00+00:00,Los Angeles Lakers,Los Angeles Lakers,final,Draft Kings,2026-12-06T22:21:31.769221+00:00,2.03,0.85,0.88,85.95,won
 401937102,2026-12-07T02:00:00+00:00,Denver Nuggets,Denver Nuggets,final,Draft Kings,2026-12-06T22:21:31.769221+00:00,1.107527,0.86,0.09,86.04,won
-401937103,2026-12-08T00:00:00+00:00,Miami Heat,,scheduled,,,,,,,unpriced
-401937104,2026-12-08T00:30:00+00:00,Toronto Raptors,,scheduled,,,,,,,unpriced
-401937105,2026-12-08T01:00:00+00:00,Chicago Bulls,,scheduled,,,,,,,unpriced
-401937106,2026-12-08T01:00:00+00:00,New Orleans Pelicans,,scheduled,,,,,,,unpriced
+401937103,2026-12-08T00:00:00+00:00,Miami Heat,Indiana Pacers,final,,,,,,,unpriced
+401937104,2026-12-08T00:30:00+00:00,Toronto Raptors,Toronto Raptors,final,,,,,,,unpriced
+401937105,2026-12-08T01:00:00+00:00,Chicago Bulls,Brooklyn Nets,final,,,,,,,unpriced
+401937106,2026-12-08T01:00:00+00:00,New Orleans Pelicans,Golden State Warriors,final,,,,,,,unpriced
+401937079,2026-12-09T00:00:00+00:00,Atlanta Hawks,,scheduled,DraftKings,2026-12-08T04:17:31.833014+00:00,2.71,,,,awaiting_final
+401937080,2026-12-09T02:30:00+00:00,San Antonio Spurs,,scheduled,DraftKings,2026-12-08T04:17:31.833014+00:00,1.282486,,,,awaiting_final
