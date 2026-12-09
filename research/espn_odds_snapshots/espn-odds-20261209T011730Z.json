@@ -1,0 +1,29 @@
+{
+  "captured_at_utc": "2026-12-09T01:17:30.662596+00:00",
+  "date_us_eastern": "2026-12-08",
+  "scheduled_future_games": 1,
+  "games_with_verified_team_side_odds": 1,
+  "games": [
+    {
+      "game_id": "401937080",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "tipoff_utc": "2026-12-09T02:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 4.22,
+          "away_decimal": 1.243902,
+          "home_american": 322,
+          "away_american": -410
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}
