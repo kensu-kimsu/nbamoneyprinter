@@ -239,7 +239,7 @@ game_id,game_time_utc,home_team,away_team,predicted_at_utc,predicted_winner,conf
 401937109,2026-12-11T00:00:00+00:00,Washington Wizards,Indiana Pacers,2026-12-09T01:16:50.700260+00:00,Indiana Pacers,0.526248,0.473752,0.526248,,,,scheduled,,,,
 401938680,2026-12-11T00:00:00+00:00,Philadelphia 76ers,Detroit Pistons,2026-12-09T01:16:50.700260+00:00,Philadelphia 76ers,0.528838,0.528838,0.471162,,,,scheduled,,,,
 401937110,2026-12-11T00:30:00+00:00,Brooklyn Nets,New Orleans Pelicans,2026-12-09T01:16:50.700260+00:00,Brooklyn Nets,0.524183,0.524183,0.475817,,,,scheduled,,,,
-401937111,2026-12-11T00:30:00+00:00,Miami Heat,Cleveland Cavaliers,2026-12-09T01:16:50.700260+00:00,Miami Heat,0.706825,0.706825,0.293175,,,,scheduled,,,,
+401937111,2026-12-11T00:30:00+00:00,Miami Heat,Cleveland Cavaliers,2026-12-09T01:16:50.700260+00:00,Miami Heat,0.706825,0.706825,0.293175,,,,scheduled,,Miami Heat,open,
 401937112,2026-12-11T01:00:00+00:00,Milwaukee Bucks,Toronto Raptors,2026-12-09T01:16:50.700260+00:00,Toronto Raptors,0.506298,0.493702,0.506298,,,,scheduled,,,,
 401938765,2026-12-11T01:00:00+00:00,Dallas Mavericks,Portland Trail Blazers,2026-12-09T01:16:50.700260+00:00,Portland Trail Blazers,0.513854,0.486146,0.513854,,,,scheduled,,,,
 401937113,2026-12-11T02:00:00+00:00,Phoenix Suns,Oklahoma City Thunder,2026-12-09T01:16:50.700260+00:00,Phoenix Suns,0.588132,0.588132,0.411868,,,,scheduled,,,,
@@ -247,3 +247,4 @@ game_id,game_time_utc,home_team,away_team,predicted_at_utc,predicted_winner,conf
 401937115,2026-12-11T03:00:00+00:00,Los Angeles Lakers,Utah Jazz,2026-12-09T01:16:50.700260+00:00,Los Angeles Lakers,0.570874,0.570874,0.429126,,,,scheduled,,,,
 401937116,2026-12-11T03:00:00+00:00,Sacramento Kings,Minnesota Timberwolves,2026-12-09T01:16:50.700260+00:00,Minnesota Timberwolves,0.77112,0.22888,0.77112,,,,scheduled,,,,
 401937117,2026-12-11T03:30:00+00:00,LA Clippers,Houston Rockets,2026-12-09T01:16:50.700260+00:00,Houston Rockets,0.762387,0.237613,0.762387,,,,scheduled,,,,
+401909456,2026-12-12T01:00:00+00:00,Boston Celtics,San Antonio Spurs,2026-12-10T05:39:57.278143+00:00,San Antonio Spurs,0.608861,0.391139,0.608861,,,,scheduled,,,,
