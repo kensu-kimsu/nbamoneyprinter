@@ -239,7 +239,7 @@ game_id,game_time_utc,home_team,away_team,predicted_at_utc,predicted_winner,conf
 401937109,2026-12-11T00:00:00+00:00,Washington Wizards,Indiana Pacers,2026-12-09T01:16:50.700260+00:00,Indiana Pacers,0.526248,0.473752,0.526248,Washington Wizards,106,105,final,0,,,
 401938680,2026-12-11T00:00:00+00:00,Philadelphia 76ers,Detroit Pistons,2026-12-09T01:16:50.700260+00:00,Philadelphia 76ers,0.528838,0.528838,0.471162,Detroit Pistons,93,110,final,0,,,
 401937110,2026-12-11T00:30:00+00:00,Brooklyn Nets,New Orleans Pelicans,2026-12-09T01:16:50.700260+00:00,Brooklyn Nets,0.524183,0.524183,0.475817,Brooklyn Nets,121,116,final,1,,,
-401937111,2026-12-11T00:30:00+00:00,Miami Heat,Cleveland Cavaliers,2026-12-09T01:16:50.700260+00:00,Miami Heat,0.706825,0.706825,0.293175,Miami Heat,139,89,final,1,Miami Heat,open,
+401937111,2026-12-11T00:30:00+00:00,Miami Heat,Cleveland Cavaliers,2026-12-09T01:16:50.700260+00:00,Miami Heat,0.706825,0.706825,0.293175,Miami Heat,139,89,final,1,Miami Heat,settled,0.70
 401937112,2026-12-11T01:00:00+00:00,Milwaukee Bucks,Toronto Raptors,2026-12-09T01:16:50.700260+00:00,Toronto Raptors,0.506298,0.493702,0.506298,Toronto Raptors,119,130,final,1,,,
 401938765,2026-12-11T01:00:00+00:00,Dallas Mavericks,Portland Trail Blazers,2026-12-09T01:16:50.700260+00:00,Portland Trail Blazers,0.513854,0.486146,0.513854,Dallas Mavericks,129,95,final,0,,,
 401937113,2026-12-11T02:00:00+00:00,Phoenix Suns,Oklahoma City Thunder,2026-12-09T01:16:50.700260+00:00,Phoenix Suns,0.588132,0.588132,0.411868,Oklahoma City Thunder,104,123,final,0,,,
