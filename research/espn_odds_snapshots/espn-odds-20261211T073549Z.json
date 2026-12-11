@@ -1,0 +1,29 @@
+{
+  "captured_at_utc": "2026-12-11T07:35:49.469762+00:00",
+  "date_us_eastern": "2026-12-11",
+  "scheduled_future_games": 1,
+  "games_with_verified_team_side_odds": 1,
+  "games": [
+    {
+      "game_id": "401909456",
+      "home": "Boston Celtics",
+      "away": "San Antonio Spurs",
+      "tipoff_utc": "2026-12-12T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "Draft Kings",
+          "home_decimal": 2.1,
+          "away_decimal": 1.769231,
+          "home_american": 110,
+          "away_american": -130
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}
