@@ -247,7 +247,7 @@ game_id,game_time_utc,home_team,away_team,predicted_at_utc,predicted_winner,conf
 401937115,2026-12-11T03:00:00+00:00,Los Angeles Lakers,Utah Jazz,2026-12-09T01:16:50.700260+00:00,Los Angeles Lakers,0.570874,0.570874,0.429126,Utah Jazz,119,120,final,0,,,
 401937116,2026-12-11T03:00:00+00:00,Sacramento Kings,Minnesota Timberwolves,2026-12-09T01:16:50.700260+00:00,Minnesota Timberwolves,0.77112,0.22888,0.77112,Sacramento Kings,109,106,final,0,,,
 401937117,2026-12-11T03:30:00+00:00,LA Clippers,Houston Rockets,2026-12-09T01:16:50.700260+00:00,Houston Rockets,0.762387,0.237613,0.762387,Houston Rockets,113,127,final,1,,,
-401909456,2026-12-12T01:00:00+00:00,Boston Celtics,San Antonio Spurs,2026-12-10T05:39:57.278143+00:00,San Antonio Spurs,0.608861,0.391139,0.608861,,,,scheduled,,,,
+401909456,2026-12-12T01:00:00+00:00,Boston Celtics,San Antonio Spurs,2026-12-10T05:39:57.278143+00:00,San Antonio Spurs,0.608861,0.391139,0.608861,,,,awaiting_final,,,,
 401910090,2026-12-12T22:00:00+00:00,Memphis Grizzlies,Milwaukee Bucks,2026-12-11T07:35:29.250001+00:00,Memphis Grizzlies,0.569357,0.569357,0.430643,,,,scheduled,,,,
 401910091,2026-12-13T00:00:00+00:00,Washington Wizards,Charlotte Hornets,2026-12-11T07:35:29.250001+00:00,Washington Wizards,0.619032,0.619032,0.380968,,,,scheduled,,,,
 401910092,2026-12-13T00:30:00+00:00,Philadelphia 76ers,Orlando Magic,2026-12-11T07:35:29.250001+00:00,Orlando Magic,0.506316,0.493684,0.506316,,,,scheduled,,,,
