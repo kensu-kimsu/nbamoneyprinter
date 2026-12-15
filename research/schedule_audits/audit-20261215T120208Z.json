@@ -1,0 +1,254 @@
+{
+  "audited_at_utc": "2026-12-15T12:02:08.378572+00:00",
+  "scheduled_future_games": 2,
+  "predicted_future_games": 2,
+  "missing_predictions": [],
+  "predictions_not_on_future_slate": [
+    "401910117",
+    "401910118",
+    "401910119",
+    "401910120",
+    "401910121",
+    "401910122",
+    "401910123",
+    "401910124",
+    "401910125",
+    "401910126",
+    "401910127",
+    "401910128",
+    "401910129"
+  ],
+  "matched_h2h_games": [
+    {
+      "game_id": "401910115",
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "tipoff_utc": "2026-12-16T01:00:00+00:00",
+      "markets": [
+        {
+          "bookmaker": "sportsbet",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:25:27.777640+00:00"
+        },
+        {
+          "bookmaker": "ladbrokes",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:48:30.462438+00:00"
+        },
+        {
+          "bookmaker": "pointsbet",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:56:30.331742+00:00"
+        },
+        {
+          "bookmaker": "neds",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:48:30.357783+00:00"
+        },
+        {
+          "bookmaker": "betright",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:49:57.654630+00:00"
+        },
+        {
+          "bookmaker": "tab",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:49:00.924158+00:00"
+        },
+        {
+          "bookmaker": "unibet",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:47:36.771043+00:00"
+        },
+        {
+          "bookmaker": "betr",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:57:43.466333+00:00"
+        },
+        {
+          "bookmaker": "playup",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:57:22.457569+00:00"
+        },
+        {
+          "bookmaker": "tabtouch",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:56:25.626430+00:00"
+        },
+        {
+          "bookmaker": "palmerbet",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:50:03.721155+00:00"
+        },
+        {
+          "bookmaker": "betdeluxe",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.318965+00:00"
+        },
+        {
+          "bookmaker": "betnation",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.394754+00:00"
+        },
+        {
+          "bookmaker": "pulsebet",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.479841+00:00"
+        },
+        {
+          "bookmaker": "yesbet",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.573414+00:00"
+        },
+        {
+          "bookmaker": "noisy",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.783785+00:00"
+        },
+        {
+          "bookmaker": "surge",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.914168+00:00"
+        },
+        {
+          "bookmaker": "bigbet",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:08.012206+00:00"
+        },
+        {
+          "bookmaker": "mightybet",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:08.129940+00:00"
+        },
+        {
+          "bookmaker": "betjet",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:08.267403+00:00"
+        },
+        {
+          "bookmaker": "pinnacle",
+          "market_id": "NBA-a31f31fb58be0a27f8bdbcb5436e6b5c-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:57:27.406331+00:00"
+        }
+      ]
+    },
+    {
+      "game_id": "401910116",
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets",
+      "tipoff_utc": "2026-12-16T04:00:00+00:00",
+      "markets": [
+        {
+          "bookmaker": "sportsbet",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:25:27.777640+00:00"
+        },
+        {
+          "bookmaker": "ladbrokes",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:48:30.462438+00:00"
+        },
+        {
+          "bookmaker": "pointsbet",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:56:30.331742+00:00"
+        },
+        {
+          "bookmaker": "neds",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:48:30.357783+00:00"
+        },
+        {
+          "bookmaker": "betright",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:49:57.654630+00:00"
+        },
+        {
+          "bookmaker": "tab",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:49:00.924158+00:00"
+        },
+        {
+          "bookmaker": "unibet",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:47:36.771043+00:00"
+        },
+        {
+          "bookmaker": "betr",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:57:43.466333+00:00"
+        },
+        {
+          "bookmaker": "playup",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:57:22.457569+00:00"
+        },
+        {
+          "bookmaker": "tabtouch",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:56:25.626430+00:00"
+        },
+        {
+          "bookmaker": "palmerbet",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:50:03.721155+00:00"
+        },
+        {
+          "bookmaker": "betdeluxe",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.318965+00:00"
+        },
+        {
+          "bookmaker": "betnation",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.394754+00:00"
+        },
+        {
+          "bookmaker": "pulsebet",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.479841+00:00"
+        },
+        {
+          "bookmaker": "yesbet",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.573414+00:00"
+        },
+        {
+          "bookmaker": "noisy",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.783785+00:00"
+        },
+        {
+          "bookmaker": "surge",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:07.914168+00:00"
+        },
+        {
+          "bookmaker": "bigbet",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:08.012206+00:00"
+        },
+        {
+          "bookmaker": "mightybet",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:08.129940+00:00"
+        },
+        {
+          "bookmaker": "betjet",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:55:08.267403+00:00"
+        },
+        {
+          "bookmaker": "pinnacle",
+          "market_id": "NBA-d8493eb3e29c3c75d39bd50c4bfb996f-NBA_H2H-0",
+          "scraped_at": "2026-12-15T11:57:27.406331+00:00"
+        }
+      ]
+    }
+  ],
+  "missing_or_stale_h2h_odds": [],
+  "complete_prediction_coverage": false,
+  "complete_odds_coverage": true,
+  "note": "H2H over/under side mapping is unverified; matched market does not authorize a bet.",
+  "prediction_file": "predictions-20261215T115821Z.json"
+}
