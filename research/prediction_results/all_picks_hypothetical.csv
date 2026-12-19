@@ -297,12 +297,12 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401910136,2026-12-19T00:30:00+00:00,Boston Celtics,,awaiting_final,DraftKings,2026-12-18T19:42:52.629509+00:00,1.163934,,,,awaiting_final
 401910137,2026-12-19T00:30:00+00:00,Orlando Magic,,awaiting_final,DraftKings,2026-12-18T19:42:52.629509+00:00,1.564972,,,,awaiting_final
 401910138,2026-12-19T00:30:00+00:00,Detroit Pistons,,awaiting_final,DraftKings,2026-12-18T19:42:52.629509+00:00,1.909091,,,,awaiting_final
-401910134,2026-12-19T01:00:00+00:00,Miami Heat,,scheduled,DraftKings,2026-12-18T19:42:52.629509+00:00,1.238095,,,,awaiting_final
-401910140,2026-12-19T01:00:00+00:00,Houston Rockets,,scheduled,DraftKings,2026-12-18T19:42:52.629509+00:00,1.469484,,,,awaiting_final
-401910141,2026-12-19T01:00:00+00:00,Phoenix Suns,,scheduled,DraftKings,2026-12-18T19:42:52.629509+00:00,1.420168,,,,awaiting_final
-401910142,2026-12-19T01:00:00+00:00,Minnesota Timberwolves,,scheduled,DraftKings,2026-12-18T19:42:52.629509+00:00,1.649351,,,,awaiting_final
-401910143,2026-12-19T01:00:00+00:00,New Orleans Pelicans,,scheduled,DraftKings,2026-12-18T19:42:52.629509+00:00,1.324675,,,,awaiting_final
-401910144,2026-12-19T01:00:00+00:00,San Antonio Spurs,,scheduled,DraftKings,2026-12-18T19:42:52.629509+00:00,1.167504,,,,awaiting_final
+401910134,2026-12-19T01:00:00+00:00,Miami Heat,,awaiting_final,DraftKings,2026-12-18T19:42:52.629509+00:00,1.238095,,,,awaiting_final
+401910140,2026-12-19T01:00:00+00:00,Houston Rockets,,awaiting_final,DraftKings,2026-12-18T19:42:52.629509+00:00,1.469484,,,,awaiting_final
+401910141,2026-12-19T01:00:00+00:00,Phoenix Suns,,awaiting_final,DraftKings,2026-12-18T19:42:52.629509+00:00,1.420168,,,,awaiting_final
+401910142,2026-12-19T01:00:00+00:00,Minnesota Timberwolves,,awaiting_final,DraftKings,2026-12-18T19:42:52.629509+00:00,1.649351,,,,awaiting_final
+401910143,2026-12-19T01:00:00+00:00,New Orleans Pelicans,,awaiting_final,DraftKings,2026-12-18T19:42:52.629509+00:00,1.324675,,,,awaiting_final
+401910144,2026-12-19T01:00:00+00:00,San Antonio Spurs,,awaiting_final,DraftKings,2026-12-18T19:42:52.629509+00:00,1.167504,,,,awaiting_final
 401910145,2026-12-19T23:00:00+00:00,Charlotte Hornets,,scheduled,,,,,,,unpriced
 401910146,2026-12-20T00:00:00+00:00,Orlando Magic,,scheduled,,,,,,,unpriced
 401910147,2026-12-20T01:00:00+00:00,Dallas Mavericks,,scheduled,,,,,,,unpriced
