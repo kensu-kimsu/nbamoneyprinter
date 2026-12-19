@@ -1,0 +1,74 @@
+{
+  "captured_at_utc": "2026-12-19T19:04:49.494574+00:00",
+  "date_us_eastern": "2026-12-19",
+  "scheduled_future_games": 4,
+  "games_with_verified_team_side_odds": 4,
+  "games": [
+    {
+      "game_id": "401910145",
+      "home": "Charlotte Hornets",
+      "away": "Portland Trail Blazers",
+      "tipoff_utc": "2026-12-19T23:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 2.36,
+          "away_decimal": 1.617284,
+          "home_american": 136,
+          "away_american": -162
+        }
+      ]
+    },
+    {
+      "game_id": "401910146",
+      "home": "Atlanta Hawks",
+      "away": "Orlando Magic",
+      "tipoff_utc": "2026-12-20T00:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.561798,
+          "away_decimal": 2.5,
+          "home_american": -178,
+          "away_american": 150
+        }
+      ]
+    },
+    {
+      "game_id": "401910147",
+      "home": "Dallas Mavericks",
+      "away": "Chicago Bulls",
+      "tipoff_utc": "2026-12-20T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.436681,
+          "away_decimal": 2.9,
+          "home_american": -229,
+          "away_american": 190
+        }
+      ]
+    },
+    {
+      "game_id": "401910148",
+      "home": "Denver Nuggets",
+      "away": "Los Angeles Lakers",
+      "tipoff_utc": "2026-12-20T02:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.465116,
+          "away_decimal": 2.79,
+          "home_american": -215,
+          "away_american": 179
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}
