@@ -1,0 +1,164 @@
+{
+  "captured_at_utc": "2026-12-20T19:16:35.433515+00:00",
+  "date_us_eastern": "2026-12-20",
+  "scheduled_future_games": 10,
+  "games_with_verified_team_side_odds": 10,
+  "games": [
+    {
+      "game_id": "401910149",
+      "home": "Brooklyn Nets",
+      "away": "Washington Wizards",
+      "tipoff_utc": "2026-12-20T20:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.833333,
+          "away_decimal": 2.01,
+          "home_american": -120,
+          "away_american": 101
+        }
+      ]
+    },
+    {
+      "game_id": "401910150",
+      "home": "Toronto Raptors",
+      "away": "Houston Rockets",
+      "tipoff_utc": "2026-12-20T20:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 3.62,
+          "away_decimal": 1.307692,
+          "home_american": 262,
+          "away_american": -325
+        }
+      ]
+    },
+    {
+      "game_id": "401910151",
+      "home": "Memphis Grizzlies",
+      "away": "Phoenix Suns",
+      "tipoff_utc": "2026-12-20T21:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.52356,
+          "away_decimal": 2.6,
+          "home_american": -191,
+          "away_american": 160
+        }
+      ]
+    },
+    {
+      "game_id": "401910152",
+      "home": "Cleveland Cavaliers",
+      "away": "Utah Jazz",
+      "tipoff_utc": "2026-12-20T23:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.33557,
+          "away_decimal": 3.42,
+          "home_american": -298,
+          "away_american": 242
+        }
+      ]
+    },
+    {
+      "game_id": "401910153",
+      "home": "Miami Heat",
+      "away": "Sacramento Kings",
+      "tipoff_utc": "2026-12-20T23:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.142857,
+          "away_decimal": 6.04,
+          "home_american": -700,
+          "away_american": 504
+        }
+      ]
+    },
+    {
+      "game_id": "401910154",
+      "home": "Atlanta Hawks",
+      "away": "Oklahoma City Thunder",
+      "tipoff_utc": "2026-12-21T00:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.961538,
+          "away_decimal": 1.877193,
+          "home_american": -104,
+          "away_american": -114
+        }
+      ]
+    },
+    {
+      "game_id": "401910155",
+      "home": "New Orleans Pelicans",
+      "away": "San Antonio Spurs",
+      "tipoff_utc": "2026-12-21T00:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 4.4,
+          "away_decimal": 1.229358,
+          "home_american": 340,
+          "away_american": -436
+        }
+      ]
+    },
+    {
+      "game_id": "401910156",
+      "home": "Boston Celtics",
+      "away": "Detroit Pistons",
+      "tipoff_utc": "2026-12-21T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.273224,
+          "away_decimal": 3.91,
+          "home_american": -366,
+          "away_american": 291
+        }
+      ]
+    },
+    {
+      "game_id": "401910157",
+      "home": "Milwaukee Bucks",
+      "away": "Golden State Warriors",
+      "tipoff_utc": "2026-12-21T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 2.31,
+          "away_decimal": 1.645161,
+          "home_american": 131,
+          "away_american": -155
+        }
+      ]
+    },
+    {
+      "game_id": "401910158",
+      "home": "LA Clippers",
+      "away": "Indiana Pacers",
+      "tipoff_utc": "2026-12-21T03:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 2.68,
+          "away_decimal": 1.49505,
+          "home_american": 168,
+          "away_american": -202
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}
