@@ -314,8 +314,8 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401910153,2026-12-20T23:00:00+00:00,Miami Heat,,awaiting_final,DraftKings,2026-12-20T19:16:34.870464+00:00,1.142857,,,,awaiting_final
 401910154,2026-12-21T00:00:00+00:00,Atlanta Hawks,,awaiting_final,DraftKings,2026-12-20T19:16:34.870464+00:00,1.961538,,,,awaiting_final
 401910155,2026-12-21T00:00:00+00:00,San Antonio Spurs,,awaiting_final,DraftKings,2026-12-20T19:16:34.870464+00:00,1.229358,,,,awaiting_final
-401910156,2026-12-21T01:00:00+00:00,Boston Celtics,,scheduled,DraftKings,2026-12-20T19:16:34.870464+00:00,1.273224,,,,awaiting_final
-401910157,2026-12-21T01:00:00+00:00,Golden State Warriors,,scheduled,DraftKings,2026-12-20T19:16:34.870464+00:00,1.645161,,,,awaiting_final
+401910156,2026-12-21T01:00:00+00:00,Boston Celtics,,awaiting_final,DraftKings,2026-12-20T19:16:34.870464+00:00,1.273224,,,,awaiting_final
+401910157,2026-12-21T01:00:00+00:00,Golden State Warriors,,awaiting_final,DraftKings,2026-12-20T19:16:34.870464+00:00,1.645161,,,,awaiting_final
 401910158,2026-12-21T03:00:00+00:00,Indiana Pacers,,scheduled,DraftKings,2026-12-20T19:16:34.870464+00:00,1.49505,,,,awaiting_final
 401910159,2026-12-22T00:00:00+00:00,Charlotte Hornets,,scheduled,,,,,,,unpriced
 401910160,2026-12-22T00:00:00+00:00,New York Knicks,,scheduled,,,,,,,unpriced
