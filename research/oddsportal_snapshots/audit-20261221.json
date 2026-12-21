@@ -1,0 +1,58 @@
+{
+  "date_us_eastern": "2026-12-21",
+  "scheduled_games": 10,
+  "scraped_records": 8,
+  "exact_matches": 0,
+  "matched_game_ids": [],
+  "unmatched_game_ids": [
+    "401910159",
+    "401910160",
+    "401910161",
+    "401910162",
+    "401910163",
+    "401910164",
+    "401910165",
+    "401910166",
+    "401910167",
+    "401910168"
+  ],
+  "schema": {
+    "rows": 8,
+    "fields": [
+      "away_score",
+      "away_team",
+      "home_away_market",
+      "home_score",
+      "home_team",
+      "league_name",
+      "match_date",
+      "match_info",
+      "match_link",
+      "partial_results",
+      "scraped_date",
+      "season",
+      "venue",
+      "venue_country",
+      "venue_town"
+    ],
+    "first_row_field_types": {
+      "scraped_date": "str",
+      "match_date": "str",
+      "season": "NoneType",
+      "match_link": "str",
+      "home_team": "str",
+      "away_team": "str",
+      "league_name": "str",
+      "home_score": "NoneType",
+      "away_score": "NoneType",
+      "partial_results": "NoneType",
+      "venue": "str",
+      "venue_town": "str",
+      "venue_country": "str",
+      "match_info": "NoneType",
+      "home_away_market": "list"
+    }
+  },
+  "paper_bets_enabled": false,
+  "reason": "Bookmaker outcome mapping and model calibration not yet validated"
+}
