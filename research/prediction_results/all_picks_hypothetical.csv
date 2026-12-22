@@ -317,13 +317,16 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401910156,2026-12-21T01:00:00+00:00,Boston Celtics,Boston Celtics,final,DraftKings,2026-12-20T19:16:34.870464+00:00,1.273224,0.78,0.21,78.38,won
 401910157,2026-12-21T01:00:00+00:00,Golden State Warriors,Golden State Warriors,final,DraftKings,2026-12-20T19:16:34.870464+00:00,1.645161,0.78,0.50,78.88,won
 401910158,2026-12-21T03:00:00+00:00,Indiana Pacers,Indiana Pacers,final,DraftKings,2026-12-20T19:16:34.870464+00:00,1.49505,0.79,0.39,79.27,won
-401910159,2026-12-22T00:00:00+00:00,Charlotte Hornets,,scheduled,,,,,,,unpriced
-401910160,2026-12-22T00:00:00+00:00,New York Knicks,,scheduled,,,,,,,unpriced
-401910161,2026-12-22T00:00:00+00:00,Orlando Magic,,scheduled,,,,,,,unpriced
-401910162,2026-12-22T00:30:00+00:00,Brooklyn Nets,,scheduled,,,,,,,unpriced
-401910163,2026-12-22T00:30:00+00:00,Miami Heat,,scheduled,,,,,,,unpriced
-401910164,2026-12-22T01:00:00+00:00,Minnesota Timberwolves,,scheduled,,,,,,,unpriced
-401910165,2026-12-22T01:00:00+00:00,Memphis Grizzlies,,scheduled,,,,,,,unpriced
-401910166,2026-12-22T01:00:00+00:00,San Antonio Spurs,,scheduled,,,,,,,unpriced
-401910167,2026-12-22T03:00:00+00:00,Los Angeles Lakers,,scheduled,,,,,,,unpriced
-401910168,2026-12-22T03:30:00+00:00,Denver Nuggets,,scheduled,,,,,,,unpriced
+401910159,2026-12-22T00:00:00+00:00,Charlotte Hornets,Charlotte Hornets,final,Draft Kings,2026-12-21T22:33:21.717907+00:00,2.04,0.79,0.82,80.09,won
+401910160,2026-12-22T00:00:00+00:00,New York Knicks,Cleveland Cavaliers,final,Draft Kings,2026-12-21T22:33:21.717907+00:00,2.02,0.80,-0.80,79.29,lost
+401910161,2026-12-22T00:00:00+00:00,Orlando Magic,Orlando Magic,final,Draft Kings,2026-12-21T22:33:21.717907+00:00,1.18622,0.79,0.15,79.44,won
+401910162,2026-12-22T00:30:00+00:00,Brooklyn Nets,,awaiting_final,Draft Kings,2026-12-21T22:33:21.717907+00:00,3.79,,,,awaiting_final
+401910163,2026-12-22T00:30:00+00:00,Miami Heat,,awaiting_final,Draft Kings,2026-12-21T22:33:21.717907+00:00,1.355872,,,,awaiting_final
+401910164,2026-12-22T01:00:00+00:00,Minnesota Timberwolves,,awaiting_final,Draft Kings,2026-12-21T22:33:21.717907+00:00,1.295858,,,,awaiting_final
+401910165,2026-12-22T01:00:00+00:00,Memphis Grizzlies,,awaiting_final,Draft Kings,2026-12-21T22:33:21.717907+00:00,1.537634,,,,awaiting_final
+401910166,2026-12-22T01:00:00+00:00,San Antonio Spurs,,awaiting_final,Draft Kings,2026-12-21T22:33:21.717907+00:00,1.192308,,,,awaiting_final
+401910167,2026-12-22T03:00:00+00:00,Los Angeles Lakers,,scheduled,Draft Kings,2026-12-21T22:33:21.717907+00:00,1.246305,,,,awaiting_final
+401910168,2026-12-22T03:30:00+00:00,Denver Nuggets,,scheduled,Draft Kings,2026-12-21T22:33:21.717907+00:00,1.215517,,,,awaiting_final
+401910169,2026-12-23T00:00:00+00:00,Toronto Raptors,,scheduled,,,,,,,unpriced
+401910170,2026-12-23T01:00:00+00:00,Oklahoma City Thunder,,scheduled,,,,,,,unpriced
+401910171,2026-12-23T03:30:00+00:00,Dallas Mavericks,,scheduled,,,,,,,unpriced
