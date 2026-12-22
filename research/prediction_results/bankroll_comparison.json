@@ -10,13 +10,13 @@
   },
   "all_ai_winners_hypothetical": {
     "total_predictions": 331,
-    "completed_games": 321,
-    "priced_completed_games": 287,
+    "completed_games": 323,
+    "priced_completed_games": 289,
     "completed_games_without_verified_odds": 34,
-    "wins": 175,
+    "wins": 177,
     "losses": 112,
-    "profit_aud": -20.56,
-    "bankroll_aud": 79.44
+    "profit_aud": -18.07,
+    "bankroll_aud": 81.93
   },
   "comparison_caveat": "The all-picks hypothetical is restricted to games with saved, verified pre-tipoff prices. Unpriced games are excluded, not assigned invented odds or zero-profit bets. Each settled hypothetical bet risks 1% of its simulated bankroll, compounded in scheduled tipoff order. It does not model the actual strategy's 5% concurrent exposure limit or real-time bet availability. This is an illustrative counterfactual, not a directly equivalent execution backtest."
 }
