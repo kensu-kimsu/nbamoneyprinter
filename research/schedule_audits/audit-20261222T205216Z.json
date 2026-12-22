@@ -1,0 +1,48 @@
+{
+  "audited_at_utc": "2026-12-22T20:52:16.890654+00:00",
+  "scheduled_future_games": 3,
+  "predicted_future_games": 3,
+  "missing_predictions": [],
+  "predictions_not_on_future_slate": [
+    "401910172",
+    "401910173",
+    "401910174",
+    "401910175",
+    "401910176",
+    "401910177",
+    "401910178",
+    "401910179",
+    "401910180",
+    "401910181",
+    "401910182",
+    "401910183",
+    "401910184",
+    "401910185",
+    "401910186"
+  ],
+  "matched_h2h_games": [],
+  "missing_or_stale_h2h_odds": [
+    {
+      "game_id": "401910169",
+      "home": "Washington Wizards",
+      "away": "Toronto Raptors",
+      "tipoff_utc": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "game_id": "401910170",
+      "home": "Oklahoma City Thunder",
+      "away": "Detroit Pistons",
+      "tipoff_utc": "2026-12-23T01:00:00+00:00"
+    },
+    {
+      "game_id": "401910171",
+      "home": "Golden State Warriors",
+      "away": "Dallas Mavericks",
+      "tipoff_utc": "2026-12-23T03:30:00+00:00"
+    }
+  ],
+  "complete_prediction_coverage": false,
+  "complete_odds_coverage": false,
+  "note": "H2H over/under side mapping is unverified; matched market does not authorize a bet.",
+  "prediction_file": "predictions-20261222T204901Z.json"
+}
