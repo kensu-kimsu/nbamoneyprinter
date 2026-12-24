@@ -1,0 +1,126 @@
+{
+  "generated_at_utc": "2026-12-24T20:36:02.474500+00:00",
+  "odds_captured_at_utc": "2026-12-24T20:36:02.361253+00:00",
+  "min_ev_pct": 8,
+  "min_model_probability_pct": 60,
+  "max_decimal_odds": 2.0,
+  "bankroll_aud": 92.2,
+  "available_exposure_aud": 4.61,
+  "category_counts": {
+    "current_priced_slate": 5
+  },
+  "decision_reasons": {
+    "below_8_percent_ev": 2,
+    "paper_bet_placed": 1,
+    "model_confidence_below_60_percent": 2
+  },
+  "decisions": [
+    {
+      "game_id": "401909097",
+      "game": "San Antonio Spurs @ New York Knicks",
+      "game_time_utc": "2026-12-25T17:00:00+00:00",
+      "predicted_winner": "San Antonio Spurs",
+      "model_win_probability": 0.708239,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.492611,
+        "expected_value_pct": 5.713
+      },
+      "best_ev_quote": {
+        "selection": "San Antonio Spurs",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.492611,
+        "model_probability": 0.708239,
+        "expected_value_pct": 5.713
+      },
+      "reason": "below_8_percent_ev",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401909098",
+      "game": "Miami Heat @ Boston Celtics",
+      "game_time_utc": "2026-12-25T19:30:00+00:00",
+      "predicted_winner": "Boston Celtics",
+      "model_win_probability": 0.665863,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.436681,
+        "expected_value_pct": -4.337
+      },
+      "best_ev_quote": {
+        "selection": "Miami Heat",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 2.9,
+        "model_probability": 0.334137,
+        "expected_value_pct": -3.1
+      },
+      "reason": "below_8_percent_ev",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401909099",
+      "game": "Philadelphia 76ers @ Los Angeles Lakers",
+      "game_time_utc": "2026-12-25T22:00:00+00:00",
+      "predicted_winner": "Los Angeles Lakers",
+      "model_win_probability": 0.698231,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.671141,
+        "expected_value_pct": 16.684
+      },
+      "best_ev_quote": {
+        "selection": "Los Angeles Lakers",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.671141,
+        "model_probability": 0.698231,
+        "expected_value_pct": 16.684
+      },
+      "reason": "paper_bet_placed",
+      "category": "current_priced_slate",
+      "placed_selection": "Los Angeles Lakers",
+      "stake_aud": 0.92
+    },
+    {
+      "game_id": "401909100",
+      "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+      "game_time_utc": "2026-12-26T01:00:00+00:00",
+      "predicted_winner": "Oklahoma City Thunder",
+      "model_win_probability": 0.51563,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 2.83,
+        "expected_value_pct": 45.923
+      },
+      "best_ev_quote": {
+        "selection": "Oklahoma City Thunder",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 2.83,
+        "model_probability": 0.51563,
+        "expected_value_pct": 45.923
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401909101",
+      "game": "Denver Nuggets @ Golden State Warriors",
+      "game_time_utc": "2026-12-26T03:30:00+00:00",
+      "predicted_winner": "Denver Nuggets",
+      "model_win_probability": 0.548086,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.684932,
+        "expected_value_pct": -7.651
+      },
+      "best_ev_quote": {
+        "selection": "Golden State Warriors",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 2.23,
+        "model_probability": 0.451914,
+        "expected_value_pct": 0.777
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    }
+  ]
+}
