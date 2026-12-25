@@ -1,0 +1,250 @@
+{
+  "generated_at_utc": "2026-12-25T20:30:25.304813+00:00",
+  "model": "espn-rolling-logistic-v1",
+  "training_games": 439,
+  "fetch_errors": [],
+  "predictions": [
+    {
+      "prediction_id": "espn-baseline-401909099-20261225T203025Z",
+      "game_id": "401909099",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "Philadelphia 76ers",
+      "game_time_utc": "2026-12-25T22:00:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.696388,
+      "away_win_probability": 0.303612,
+      "predicted_winner": "Los Angeles Lakers",
+      "feature_values": [
+        0.39999999999999997,
+        0.72,
+        0.7750000000000004,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401909100-20261225T203025Z",
+      "game_id": "401909100",
+      "home_team": "Minnesota Timberwolves",
+      "away_team": "Oklahoma City Thunder",
+      "game_time_utc": "2026-12-26T01:00:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.484156,
+      "away_win_probability": 0.515844,
+      "predicted_winner": "Oklahoma City Thunder",
+      "feature_values": [
+        0.0,
+        -0.105,
+        0.04999999999999982,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401909101-20261225T203025Z",
+      "game_id": "401909101",
+      "home_team": "Golden State Warriors",
+      "away_team": "Denver Nuggets",
+      "game_time_utc": "2026-12-26T03:30:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.454021,
+      "away_win_probability": 0.545979,
+      "predicted_winner": "Denver Nuggets",
+      "feature_values": [
+        -0.09999999999999998,
+        -0.135,
+        0.040000000000000036,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910187-20261225T203025Z",
+      "game_id": "401910187",
+      "home_team": "Washington Wizards",
+      "away_team": "Portland Trail Blazers",
+      "game_time_utc": "2026-12-26T18:00:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.542003,
+      "away_win_probability": 0.457997,
+      "predicted_winner": "Washington Wizards",
+      "feature_values": [
+        0.10000000000000003,
+        0.08500000000000002,
+        0.120000000000001,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910188-20261225T203025Z",
+      "game_id": "401910188",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Charlotte Hornets",
+      "game_time_utc": "2026-12-26T20:30:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.438754,
+      "away_win_probability": 0.561246,
+      "predicted_winner": "Charlotte Hornets",
+      "feature_values": [
+        -0.09999999999999998,
+        -0.20500000000000002,
+        0.08499999999999996,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910189-20261225T203025Z",
+      "game_id": "401910189",
+      "home_team": "Utah Jazz",
+      "away_team": "Indiana Pacers",
+      "game_time_utc": "2026-12-26T22:00:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.300247,
+      "away_win_probability": 0.699753,
+      "predicted_winner": "Indiana Pacers",
+      "feature_values": [
+        -0.29999999999999993,
+        -0.7649999999999999,
+        -0.05999999999999961,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910190-20261225T203025Z",
+      "game_id": "401910190",
+      "home_team": "Brooklyn Nets",
+      "away_team": "New Orleans Pelicans",
+      "game_time_utc": "2026-12-26T23:00:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.706775,
+      "away_win_probability": 0.293225,
+      "predicted_winner": "Brooklyn Nets",
+      "feature_values": [
+        0.5,
+        0.465,
+        0.004999999999999893,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910191-20261225T203025Z",
+      "game_id": "401910191",
+      "home_team": "Orlando Magic",
+      "away_team": "Toronto Raptors",
+      "game_time_utc": "2026-12-27T00:00:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.660214,
+      "away_win_probability": 0.339786,
+      "predicted_winner": "Orlando Magic",
+      "feature_values": [
+        0.19999999999999996,
+        0.625,
+        0.20499999999999918,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910192-20261225T203025Z",
+      "game_id": "401910192",
+      "home_team": "Chicago Bulls",
+      "away_team": "Detroit Pistons",
+      "game_time_utc": "2026-12-27T01:00:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.558182,
+      "away_win_probability": 0.441818,
+      "predicted_winner": "Chicago Bulls",
+      "feature_values": [
+        0.09999999999999998,
+        0.20999999999999996,
+        0.27999999999999936,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910193-20261225T203025Z",
+      "game_id": "401910193",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Phoenix Suns",
+      "game_time_utc": "2026-12-27T01:00:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.546162,
+      "away_win_probability": 0.453838,
+      "predicted_winner": "Dallas Mavericks",
+      "feature_values": [
+        0.0,
+        0.275,
+        0.27000000000000046,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910194-20261225T203025Z",
+      "game_id": "401910194",
+      "home_team": "LA Clippers",
+      "away_team": "Memphis Grizzlies",
+      "game_time_utc": "2026-12-27T03:30:00+00:00",
+      "predicted_at_utc": "2026-12-25T20:30:25.304813+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.30034,
+      "away_win_probability": 0.69966,
+      "predicted_winner": "Memphis Grizzlies",
+      "feature_values": [
+        -0.39999999999999997,
+        -0.6699999999999999,
+        -0.20999999999999996,
+        1.0,
+        1.0
+      ],
+      "training_games": 439,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    }
+  ]
+}

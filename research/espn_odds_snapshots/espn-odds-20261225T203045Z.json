@@ -1,0 +1,59 @@
+{
+  "captured_at_utc": "2026-12-25T20:30:45.097322+00:00",
+  "date_us_eastern": "2026-12-25",
+  "scheduled_future_games": 3,
+  "games_with_verified_team_side_odds": 3,
+  "games": [
+    {
+      "game_id": "401909099",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "tipoff_utc": "2026-12-25T22:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.854701,
+          "away_decimal": 1.990099,
+          "home_american": -117,
+          "away_american": -101
+        }
+      ]
+    },
+    {
+      "game_id": "401909100",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "tipoff_utc": "2026-12-26T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.540541,
+          "away_decimal": 2.55,
+          "home_american": -185,
+          "away_american": 155
+        }
+      ]
+    },
+    {
+      "game_id": "401909101",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets",
+      "tipoff_utc": "2026-12-26T03:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 2.55,
+          "away_decimal": 1.540541,
+          "home_american": 155,
+          "away_american": -185
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}
