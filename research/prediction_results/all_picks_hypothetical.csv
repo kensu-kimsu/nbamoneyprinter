@@ -345,7 +345,7 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401910184,2026-12-24T03:00:00+00:00,Los Angeles Lakers,Denver Nuggets,final,DraftKings,2026-12-23T20:37:47.980752+00:00,1.60241,0.82,-0.82,81.33,lost
 401910185,2026-12-24T03:00:00+00:00,Dallas Mavericks,Dallas Mavericks,final,DraftKings,2026-12-23T20:37:47.980752+00:00,1.3367,0.81,0.27,81.60,won
 401910186,2026-12-24T03:30:00+00:00,Golden State Warriors,LA Clippers,final,DraftKings,2026-12-23T20:37:47.980752+00:00,1.574713,0.82,-0.82,80.78,lost
-401909097,2026-12-25T17:00:00+00:00,San Antonio Spurs,,scheduled,Draft Kings,2026-12-24T20:36:01.882334+00:00,1.492611,,,,awaiting_final
+401909097,2026-12-25T17:00:00+00:00,San Antonio Spurs,,awaiting_final,Draft Kings,2026-12-24T20:36:01.882334+00:00,1.492611,,,,awaiting_final
 401909098,2026-12-25T19:30:00+00:00,Boston Celtics,,scheduled,Draft Kings,2026-12-24T20:36:01.882334+00:00,1.436681,,,,awaiting_final
 401909099,2026-12-25T22:00:00+00:00,Los Angeles Lakers,,scheduled,Draft Kings,2026-12-24T20:36:01.882334+00:00,1.671141,,,,awaiting_final
 401909100,2026-12-26T01:00:00+00:00,Oklahoma City Thunder,,scheduled,Draft Kings,2026-12-24T20:36:01.882334+00:00,2.83,,,,awaiting_final
