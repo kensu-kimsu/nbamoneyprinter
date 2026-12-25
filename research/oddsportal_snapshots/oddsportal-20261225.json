@@ -1,0 +1,48 @@
+[
+    {
+        "scraped_date": "2026-12-25 20:01:14 UTC",
+        "match_date": "2026-12-25 19:30:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/boston-celtics-KYD9hVEm/miami-heat-CQ7AXnT5/inplay-odds/#YuCn4fuf",
+        "home_team": "Boston Celtics",
+        "away_team": "Miami Heat",
+        "league_name": "NBA",
+        "home_score": "16",
+        "away_score": "9",
+        "partial_results": "(16:9)",
+        "venue": "TD Garden",
+        "venue_town": "Boston, MA",
+        "venue_country": "USA",
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "1.29",
+                "2": "3.50",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.23",
+                "2": "4.10",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.23",
+                "2": "3.90",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.23",
+                "2": "4.00",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    }
+]
