@@ -348,8 +348,8 @@ game_id,game_time_utc,home_team,away_team,predicted_at_utc,predicted_winner,conf
 401909097,2026-12-25T17:00:00+00:00,New York Knicks,San Antonio Spurs,2026-12-24T20:35:38.738982+00:00,San Antonio Spurs,0.708239,0.291761,0.708239,San Antonio Spurs,91,93,final,1,,,
 401909098,2026-12-25T19:30:00+00:00,Boston Celtics,Miami Heat,2026-12-24T20:35:38.738982+00:00,Boston Celtics,0.665863,0.665863,0.334137,Boston Celtics,131,85,final,1,,,
 401909099,2026-12-25T22:00:00+00:00,Los Angeles Lakers,Philadelphia 76ers,2026-12-24T20:35:38.738982+00:00,Los Angeles Lakers,0.698231,0.698231,0.301769,Philadelphia 76ers,104,126,final,0,Los Angeles Lakers,settled,-0.92
-401909100,2026-12-26T01:00:00+00:00,Minnesota Timberwolves,Oklahoma City Thunder,2026-12-24T20:35:38.738982+00:00,Oklahoma City Thunder,0.51563,0.48437,0.51563,,,,awaiting_final,,,,
-401909101,2026-12-26T03:30:00+00:00,Golden State Warriors,Denver Nuggets,2026-12-24T20:35:38.738982+00:00,Denver Nuggets,0.548086,0.451914,0.548086,,,,scheduled,,,,
+401909100,2026-12-26T01:00:00+00:00,Minnesota Timberwolves,Oklahoma City Thunder,2026-12-24T20:35:38.738982+00:00,Oklahoma City Thunder,0.51563,0.48437,0.51563,Oklahoma City Thunder,107,114,final,1,,,
+401909101,2026-12-26T03:30:00+00:00,Golden State Warriors,Denver Nuggets,2026-12-24T20:35:38.738982+00:00,Denver Nuggets,0.548086,0.451914,0.548086,Denver Nuggets,108,116,final,1,,,
 401910187,2026-12-26T18:00:00+00:00,Washington Wizards,Portland Trail Blazers,2026-12-25T20:30:25.304813+00:00,Washington Wizards,0.542003,0.542003,0.457997,,,,scheduled,,,,
 401910188,2026-12-26T20:30:00+00:00,Atlanta Hawks,Charlotte Hornets,2026-12-25T20:30:25.304813+00:00,Charlotte Hornets,0.561246,0.438754,0.561246,,,,scheduled,,,,
 401910189,2026-12-26T22:00:00+00:00,Utah Jazz,Indiana Pacers,2026-12-25T20:30:25.304813+00:00,Indiana Pacers,0.699753,0.300247,0.699753,,,,scheduled,,,,
