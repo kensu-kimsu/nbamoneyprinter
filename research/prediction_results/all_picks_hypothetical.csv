@@ -353,11 +353,11 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401910187,2026-12-26T18:00:00+00:00,Washington Wizards,Washington Wizards,final,,,,,,,unpriced
 401910188,2026-12-26T20:30:00+00:00,Charlotte Hornets,Charlotte Hornets,final,DraftKings,2026-12-26T19:23:50.083479+00:00,2.8,0.83,1.49,84.24,won
 401910189,2026-12-26T22:00:00+00:00,Indiana Pacers,Indiana Pacers,final,DraftKings,2026-12-26T19:23:50.083479+00:00,1.675676,0.84,0.57,84.81,won
-401910190,2026-12-26T23:00:00+00:00,Brooklyn Nets,,awaiting_final,DraftKings,2026-12-26T19:23:50.083479+00:00,1.740741,,,,awaiting_final
-401910191,2026-12-27T00:00:00+00:00,Orlando Magic,,awaiting_final,DraftKings,2026-12-26T19:23:50.083479+00:00,1.621118,,,,awaiting_final
-401910192,2026-12-27T01:00:00+00:00,Chicago Bulls,,awaiting_final,DraftKings,2026-12-26T19:23:50.083479+00:00,2.55,,,,awaiting_final
-401910193,2026-12-27T01:00:00+00:00,Dallas Mavericks,,awaiting_final,DraftKings,2026-12-26T19:23:50.083479+00:00,1.714286,,,,awaiting_final
-401910194,2026-12-27T03:30:00+00:00,Memphis Grizzlies,,scheduled,DraftKings,2026-12-26T19:23:50.083479+00:00,1.268817,,,,awaiting_final
+401910190,2026-12-26T23:00:00+00:00,Brooklyn Nets,Brooklyn Nets,final,DraftKings,2026-12-26T19:23:50.083479+00:00,1.740741,0.85,0.63,85.44,won
+401910191,2026-12-27T00:00:00+00:00,Orlando Magic,Orlando Magic,final,DraftKings,2026-12-26T19:23:50.083479+00:00,1.621118,0.85,0.53,85.97,won
+401910192,2026-12-27T01:00:00+00:00,Chicago Bulls,Detroit Pistons,final,DraftKings,2026-12-26T19:23:50.083479+00:00,2.55,0.86,-0.86,85.11,lost
+401910193,2026-12-27T01:00:00+00:00,Dallas Mavericks,Dallas Mavericks,final,DraftKings,2026-12-26T19:23:50.083479+00:00,1.714286,0.85,0.61,85.72,won
+401910194,2026-12-27T03:30:00+00:00,Memphis Grizzlies,Memphis Grizzlies,final,DraftKings,2026-12-26T19:23:50.083479+00:00,1.268817,0.86,0.23,85.95,won
 401910195,2026-12-27T20:30:00+00:00,Houston Rockets,,scheduled,,,,,,,unpriced
 401910196,2026-12-27T23:00:00+00:00,Cleveland Cavaliers,,scheduled,,,,,,,unpriced
 401910197,2026-12-27T23:00:00+00:00,Charlotte Hornets,,scheduled,,,,,,,unpriced
