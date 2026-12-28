@@ -364,12 +364,12 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401910198,2026-12-27T23:00:00+00:00,Brooklyn Nets,New York Knicks,final,Draft Kings,2026-12-27T19:40:28.428708+00:00,4.43,0.88,-0.88,87.15,lost
 401910199,2026-12-27T23:00:00+00:00,Orlando Magic,Orlando Magic,final,Draft Kings,2026-12-27T19:40:28.428708+00:00,1.307692,0.87,0.27,87.42,won
 401910200,2026-12-27T23:00:00+00:00,Utah Jazz,Utah Jazz,final,Draft Kings,2026-12-27T19:40:28.428708+00:00,1.680272,0.87,0.59,88.01,won
-401910201,2026-12-28T00:00:00+00:00,Detroit Pistons,,awaiting_final,Draft Kings,2026-12-27T19:40:28.428708+00:00,1.806452,,,,awaiting_final
-401910202,2026-12-28T00:00:00+00:00,San Antonio Spurs,,awaiting_final,Draft Kings,2026-12-27T19:40:28.428708+00:00,1.52356,,,,awaiting_final
-401910203,2026-12-28T01:00:00+00:00,Indiana Pacers,,awaiting_final,Draft Kings,2026-12-27T19:40:28.428708+00:00,4.42,,,,awaiting_final
-401910204,2026-12-28T01:30:00+00:00,Minnesota Timberwolves,,awaiting_final,Draft Kings,2026-12-27T19:40:28.428708+00:00,1.917431,,,,awaiting_final
-401910205,2026-12-28T02:00:00+00:00,Philadelphia 76ers,,awaiting_final,Draft Kings,2026-12-27T19:40:28.428708+00:00,1.253807,,,,awaiting_final
-401910206,2026-12-28T02:00:00+00:00,Memphis Grizzlies,,awaiting_final,Draft Kings,2026-12-27T19:40:28.428708+00:00,2.11,,,,awaiting_final
+401910201,2026-12-28T00:00:00+00:00,Detroit Pistons,Detroit Pistons,final,Draft Kings,2026-12-27T19:40:28.428708+00:00,1.806452,0.88,0.71,88.72,won
+401910202,2026-12-28T00:00:00+00:00,San Antonio Spurs,San Antonio Spurs,final,Draft Kings,2026-12-27T19:40:28.428708+00:00,1.52356,0.89,0.47,89.19,won
+401910203,2026-12-28T01:00:00+00:00,Indiana Pacers,Denver Nuggets,final,Draft Kings,2026-12-27T19:40:28.428708+00:00,4.42,0.89,-0.89,88.30,lost
+401910204,2026-12-28T01:30:00+00:00,Minnesota Timberwolves,Golden State Warriors,final,Draft Kings,2026-12-27T19:40:28.428708+00:00,1.917431,0.88,-0.88,87.42,lost
+401910205,2026-12-28T02:00:00+00:00,Philadelphia 76ers,Philadelphia 76ers,final,Draft Kings,2026-12-27T19:40:28.428708+00:00,1.253807,0.87,0.22,87.64,won
+401910206,2026-12-28T02:00:00+00:00,Memphis Grizzlies,Los Angeles Lakers,final,Draft Kings,2026-12-27T19:40:28.428708+00:00,2.11,0.88,-0.88,86.76,lost
 401910207,2026-12-29T00:30:00+00:00,Toronto Raptors,,scheduled,,,,,,,unpriced
 401910208,2026-12-29T01:00:00+00:00,Boston Celtics,,scheduled,,,,,,,unpriced
 401910209,2026-12-29T02:00:00+00:00,Phoenix Suns,,scheduled,,,,,,,unpriced
