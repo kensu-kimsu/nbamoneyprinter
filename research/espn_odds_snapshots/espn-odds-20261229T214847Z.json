@@ -1,0 +1,144 @@
+{
+  "captured_at_utc": "2026-12-29T21:48:47.433013+00:00",
+  "date_us_eastern": "2026-12-29",
+  "scheduled_future_games": 9,
+  "games_with_verified_team_side_odds": 9,
+  "games": [
+    {
+      "game_id": "401910211",
+      "home": "Atlanta Hawks",
+      "away": "Chicago Bulls",
+      "tipoff_utc": "2026-12-30T00:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.462963,
+          "away_decimal": 2.8,
+          "home_american": -216,
+          "away_american": 180
+        }
+      ]
+    },
+    {
+      "game_id": "401910212",
+      "home": "Charlotte Hornets",
+      "away": "Orlando Magic",
+      "tipoff_utc": "2026-12-30T00:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.854701,
+          "away_decimal": 1.990099,
+          "home_american": -117,
+          "away_american": -101
+        }
+      ]
+    },
+    {
+      "game_id": "401910213",
+      "home": "Indiana Pacers",
+      "away": "LA Clippers",
+      "tipoff_utc": "2026-12-30T00:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.28169,
+          "away_decimal": 3.84,
+          "home_american": -355,
+          "away_american": 284
+        }
+      ]
+    },
+    {
+      "game_id": "401910214",
+      "home": "Dallas Mavericks",
+      "away": "Miami Heat",
+      "tipoff_utc": "2026-12-30T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 2.03,
+          "away_decimal": 1.819672,
+          "home_american": 103,
+          "away_american": -122
+        }
+      ]
+    },
+    {
+      "game_id": "401910215",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "tipoff_utc": "2026-12-30T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 2.45,
+          "away_decimal": 1.578035,
+          "home_american": 145,
+          "away_american": -173
+        }
+      ]
+    },
+    {
+      "game_id": "401910216",
+      "home": "Oklahoma City Thunder",
+      "away": "Milwaukee Bucks",
+      "tipoff_utc": "2026-12-30T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.16129,
+          "away_decimal": 5.54,
+          "home_american": -620,
+          "away_american": 454
+        }
+      ]
+    },
+    {
+      "game_id": "401910217",
+      "home": "Portland Trail Blazers",
+      "away": "Brooklyn Nets",
+      "tipoff_utc": "2026-12-30T03:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.277778,
+          "away_decimal": 3.87,
+          "home_american": -360,
+          "away_american": 287
+        }
+      ]
+    },
+    {
+      "game_id": "401910218",
+      "home": "Sacramento Kings",
+      "away": "Philadelphia 76ers",
+      "tipoff_utc": "2026-12-30T03:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 3.86,
+          "away_decimal": 1.27933,
+          "home_american": 286,
+          "away_american": -358
+        }
+      ]
+    },
+    {
+      "game_id": "401910219",
+      "home": "Los Angeles Lakers",
+      "away": "Houston Rockets",
+      "tipoff_utc": "2026-12-30T03:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.980392,
+          "away_decimal": 1.862069,
+          "home_american": -102,
+          "away_american": -116
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false
+}
