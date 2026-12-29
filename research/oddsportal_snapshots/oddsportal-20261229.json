@@ -1,0 +1,462 @@
+[
+    {
+        "scraped_date": "2026-12-29 21:26:57 UTC",
+        "match_date": "2026-12-30 00:00:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/atlanta-hawks-xAO4gBas/chicago-bulls-bPjc49q0/#0Gcx2yxq",
+        "home_team": "Atlanta Hawks",
+        "away_team": "Chicago Bulls",
+        "league_name": "NBA",
+        "home_score": null,
+        "away_score": null,
+        "partial_results": null,
+        "venue": "State Farm Arena",
+        "venue_town": "Atlanta, GA",
+        "venue_country": "USA",
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "1.48",
+                "2": "2.75",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.46",
+                "2": "2.80",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.46",
+                "2": "2.75",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.48",
+                "2": "2.76",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    },
+    {
+        "scraped_date": "2026-12-29 21:27:07 UTC",
+        "match_date": "2026-12-30 00:00:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/charlotte-hornets-xftMikUg/orlando-magic-QZMS36Dn/#YTep0F6e",
+        "home_team": "Charlotte Hornets",
+        "away_team": "Orlando Magic",
+        "league_name": "NBA",
+        "home_score": null,
+        "away_score": null,
+        "partial_results": null,
+        "venue": "Spectrum Center",
+        "venue_town": "Charlotte, NC",
+        "venue_country": "USA",
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "1.88",
+                "2": "1.94",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.85",
+                "2": "1.99",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.83",
+                "2": "2.00",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.86",
+                "2": "1.98",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    },
+    {
+        "scraped_date": "2026-12-29 21:27:15 UTC",
+        "match_date": "2026-12-30 00:00:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/indiana-pacers-YPohMUTt/los-angeles-clippers-vPeTYlqm/#UX667cEL",
+        "home_team": "Indiana Pacers",
+        "away_team": "Los Angeles Clippers",
+        "league_name": "NBA",
+        "home_score": null,
+        "away_score": null,
+        "partial_results": null,
+        "venue": "Gainbridge Fieldhouse",
+        "venue_town": "Indianapolis, IN",
+        "venue_country": "USA",
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "1.26",
+                "2": "4.10",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.25",
+                "2": "4.11",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.26",
+                "2": "3.90",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.25",
+                "2": "4.20",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    },
+    {
+        "scraped_date": "2026-12-29 21:27:24 UTC",
+        "match_date": "2026-12-30 01:00:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/dallas-mavericks-YouS3mEC/miami-heat-CQ7AXnT5/#QcF8mcvm",
+        "home_team": "Dallas Mavericks",
+        "away_team": "Miami Heat",
+        "league_name": "NBA",
+        "home_score": null,
+        "away_score": null,
+        "partial_results": null,
+        "venue": "American Airlines Center",
+        "venue_town": "Dallas, TX",
+        "venue_country": "USA",
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "2.08",
+                "2": "1.78",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "2.03",
+                "2": "1.81",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "2.05",
+                "2": "1.80",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "2.08",
+                "2": "1.79",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    },
+    {
+        "scraped_date": "2026-12-29 21:27:32 UTC",
+        "match_date": "2026-12-30 01:00:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/memphis-grizzlies-U1I5YSDa/san-antonio-spurs-IwmkErSH/#fBhy65fE",
+        "home_team": "Memphis Grizzlies",
+        "away_team": "San Antonio Spurs",
+        "league_name": "NBA",
+        "home_score": null,
+        "away_score": null,
+        "partial_results": null,
+        "venue": "FedExForum",
+        "venue_town": "Memphis, TN",
+        "venue_country": "USA",
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "2.50",
+                "2": "1.56",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "2.45",
+                "2": "1.57",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "2.45",
+                "2": "1.57",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "2.62",
+                "2": "1.52",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    },
+    {
+        "scraped_date": "2026-12-29 21:27:38 UTC",
+        "match_date": "2026-12-30 01:00:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/milwaukee-bucks-QTBEW6rC/oklahoma-city-thunder-0fHFHEWD/#tfahbgy8",
+        "home_team": "Oklahoma City Thunder",
+        "away_team": "Milwaukee Bucks",
+        "league_name": "NBA",
+        "home_score": null,
+        "away_score": null,
+        "partial_results": null,
+        "venue": "Paycom Center",
+        "venue_town": "Oklahoma, OK",
+        "venue_country": "USA",
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "1.15",
+                "2": "5.75",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.16",
+                "2": "5.54",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.16",
+                "2": "5.30",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.15",
+                "2": "5.90",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    },
+    {
+        "scraped_date": "2026-12-29 21:27:46 UTC",
+        "match_date": "2026-12-30 03:00:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/brooklyn-nets-bsAMUpDO/portland-trail-blazers-4Awl14c5/#tlMOqFwC",
+        "home_team": "Portland Trail Blazers",
+        "away_team": "Brooklyn Nets",
+        "league_name": "NBA",
+        "home_score": null,
+        "away_score": null,
+        "partial_results": null,
+        "venue": "Moda Center",
+        "venue_town": "Portland, OR",
+        "venue_country": "USA",
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "1.27",
+                "2": "3.90",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.26",
+                "2": "3.96",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.26",
+                "2": "3.90",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.27",
+                "2": "3.95",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    },
+    {
+        "scraped_date": "2026-12-29 21:30:23 UTC",
+        "match_date": "2026-12-29 01:00:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/boston-celtics-KYD9hVEm/cleveland-cavaliers-xGk13Tb6/#rcI4mxNk",
+        "home_team": "Boston Celtics",
+        "away_team": "Cleveland Cavaliers",
+        "league_name": "NBA",
+        "home_score": "134",
+        "away_score": "120",
+        "partial_results": "(31:26, 29:30, 35:37, 39:27)",
+        "venue": null,
+        "venue_town": null,
+        "venue_country": null,
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "1.26",
+                "2": "4.10",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.25",
+                "2": "4.11",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.26",
+                "2": "3.90",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.25",
+                "2": "4.15",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    },
+    {
+        "scraped_date": "2026-12-29 21:31:05 UTC",
+        "match_date": "2026-12-29 02:00:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/golden-state-warriors-SxUtXqch/phoenix-suns-M1Gy2pra/#jNLCoGi2",
+        "home_team": "Phoenix Suns",
+        "away_team": "Golden State Warriors",
+        "league_name": "NBA",
+        "home_score": "110",
+        "away_score": "107",
+        "partial_results": "(21:26, 39:21, 31:33, 19:27)",
+        "venue": null,
+        "venue_town": null,
+        "venue_country": null,
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "1.30",
+                "2": "3.65",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.30",
+                "2": "3.63",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.30",
+                "2": "3.60",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.28",
+                "2": "3.90",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    },
+    {
+        "scraped_date": "2026-12-29 21:31:13 UTC",
+        "match_date": "2026-12-29 03:30:00 UTC",
+        "season": null,
+        "match_link": "https://www.oddsportal.com/basketball/h2h/denver-nuggets-CxvW27TI/minnesota-timberwolves-KjBIVQcI/#rH8b9Jq9",
+        "home_team": "Denver Nuggets",
+        "away_team": "Minnesota Timberwolves",
+        "league_name": "NBA",
+        "home_score": "101",
+        "away_score": "113",
+        "partial_results": "(22:31, 27:37, 24:18, 28:27)",
+        "venue": null,
+        "venue_town": null,
+        "venue_country": null,
+        "match_info": null,
+        "home_away_market": [
+            {
+                "1": "1.41",
+                "2": "3.00",
+                "bookmaker_name": "bet365.us",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.40",
+                "2": "3.06",
+                "bookmaker_name": "DraftKings",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.40",
+                "2": "3.00",
+                "bookmaker_name": "Fanatics",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            },
+            {
+                "1": "1.40",
+                "2": "3.05",
+                "bookmaker_name": "Fanduel",
+                "period": "FullIncludingOT",
+                "submarket_name": "Home/Away"
+            }
+        ]
+    }
+]
