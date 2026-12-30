@@ -1,0 +1,245 @@
+{
+  "generated_at_utc": "2026-12-30T21:16:58.564039+00:00",
+  "odds_captured_at_utc": "2026-12-30T21:16:58.421030+00:00",
+  "min_ev_pct": 8,
+  "min_model_probability_pct": 60,
+  "max_decimal_odds": 2.0,
+  "bankroll_aud": 92.56,
+  "available_exposure_aud": 4.63,
+  "category_counts": {
+    "current_priced_slate": 6,
+    "upcoming": 9
+  },
+  "decision_reasons": {
+    "below_8_percent_ev": 3,
+    "model_confidence_below_60_percent": 3,
+    "not_in_current_odds_slate": 9
+  },
+  "decisions": [
+    {
+      "game_id": "401910220",
+      "game": "New Orleans Pelicans @ Detroit Pistons",
+      "game_time_utc": "2026-12-31T00:00:00+00:00",
+      "predicted_winner": "Detroit Pistons",
+      "model_win_probability": 0.648391,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.251889,
+        "expected_value_pct": -18.829
+      },
+      "best_ev_quote": {
+        "selection": "New Orleans Pelicans",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 4.13,
+        "model_probability": 0.351609,
+        "expected_value_pct": 45.215
+      },
+      "reason": "below_8_percent_ev",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910221",
+      "game": "Washington Wizards @ Toronto Raptors",
+      "game_time_utc": "2026-12-31T00:30:00+00:00",
+      "predicted_winner": "Toronto Raptors",
+      "model_win_probability": 0.513988,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.321543,
+        "expected_value_pct": -32.074
+      },
+      "best_ev_quote": {
+        "selection": "Washington Wizards",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 3.52,
+        "model_probability": 0.486012,
+        "expected_value_pct": 71.076
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910222",
+      "game": "Boston Celtics @ Chicago Bulls",
+      "game_time_utc": "2026-12-31T01:00:00+00:00",
+      "predicted_winner": "Boston Celtics",
+      "model_win_probability": 0.702224,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.166667,
+        "expected_value_pct": -18.074
+      },
+      "best_ev_quote": {
+        "selection": "Chicago Bulls",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 5.45,
+        "model_probability": 0.297776,
+        "expected_value_pct": 62.288
+      },
+      "reason": "below_8_percent_ev",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910223",
+      "game": "Philadelphia 76ers @ Phoenix Suns",
+      "game_time_utc": "2026-12-31T02:00:00+00:00",
+      "predicted_winner": "Phoenix Suns",
+      "model_win_probability": 0.580814,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.581395,
+        "expected_value_pct": -8.15
+      },
+      "best_ev_quote": {
+        "selection": "Philadelphia 76ers",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 2.45,
+        "model_probability": 0.419186,
+        "expected_value_pct": 2.701
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910224",
+      "game": "New York Knicks @ Utah Jazz",
+      "game_time_utc": "2026-12-31T02:00:00+00:00",
+      "predicted_winner": "New York Knicks",
+      "model_win_probability": 0.531191,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.492611,
+        "expected_value_pct": -20.714
+      },
+      "best_ev_quote": {
+        "selection": "Utah Jazz",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 2.69,
+        "model_probability": 0.468809,
+        "expected_value_pct": 26.11
+      },
+      "reason": "model_confidence_below_60_percent",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910225",
+      "game": "Houston Rockets @ Golden State Warriors",
+      "game_time_utc": "2026-12-31T03:00:00+00:00",
+      "predicted_winner": "Houston Rockets",
+      "model_win_probability": 0.608866,
+      "predicted_winner_quote": {
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 1.344828,
+        "expected_value_pct": -18.118
+      },
+      "best_ev_quote": {
+        "selection": "Golden State Warriors",
+        "bookmaker": "Draft Kings",
+        "decimal_odds": 3.36,
+        "model_probability": 0.391134,
+        "expected_value_pct": 31.421
+      },
+      "reason": "below_8_percent_ev",
+      "category": "current_priced_slate"
+    },
+    {
+      "game_id": "401910226",
+      "game": "San Antonio Spurs @ Charlotte Hornets",
+      "game_time_utc": "2026-12-31T18:00:00+00:00",
+      "predicted_winner": "Charlotte Hornets",
+      "model_win_probability": 0.500824,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910227",
+      "game": "Milwaukee Bucks @ Atlanta Hawks",
+      "game_time_utc": "2026-12-31T20:00:00+00:00",
+      "predicted_winner": "Atlanta Hawks",
+      "model_win_probability": 0.72488,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910228",
+      "game": "LA Clippers @ Cleveland Cavaliers",
+      "game_time_utc": "2026-12-31T20:00:00+00:00",
+      "predicted_winner": "Cleveland Cavaliers",
+      "model_win_probability": 0.685859,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910229",
+      "game": "Orlando Magic @ Indiana Pacers",
+      "game_time_utc": "2026-12-31T20:00:00+00:00",
+      "predicted_winner": "Orlando Magic",
+      "model_win_probability": 0.504312,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910230",
+      "game": "Denver Nuggets @ Minnesota Timberwolves",
+      "game_time_utc": "2026-12-31T21:00:00+00:00",
+      "predicted_winner": "Denver Nuggets",
+      "model_win_probability": 0.593924,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910231",
+      "game": "Brooklyn Nets @ Sacramento Kings",
+      "game_time_utc": "2026-12-31T23:00:00+00:00",
+      "predicted_winner": "Brooklyn Nets",
+      "model_win_probability": 0.643904,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910232",
+      "game": "Los Angeles Lakers @ New Orleans Pelicans",
+      "game_time_utc": "2027-01-01T01:00:00+00:00",
+      "predicted_winner": "Los Angeles Lakers",
+      "model_win_probability": 0.687452,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910233",
+      "game": "Miami Heat @ Oklahoma City Thunder",
+      "game_time_utc": "2027-01-01T01:00:00+00:00",
+      "predicted_winner": "Oklahoma City Thunder",
+      "model_win_probability": 0.71677,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    },
+    {
+      "game_id": "401910234",
+      "game": "New York Knicks @ Phoenix Suns",
+      "game_time_utc": "2027-01-01T02:00:00+00:00",
+      "predicted_winner": "Phoenix Suns",
+      "model_win_probability": 0.537569,
+      "predicted_winner_quote": null,
+      "best_ev_quote": null,
+      "reason": "not_in_current_odds_slate",
+      "category": "upcoming"
+    }
+  ]
+}

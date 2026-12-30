@@ -1,0 +1,104 @@
+{
+  "captured_at_utc": "2026-12-30T21:16:58.421030+00:00",
+  "date_us_eastern": "2026-12-30",
+  "scheduled_future_games": 6,
+  "games_with_verified_team_side_odds": 6,
+  "games": [
+    {
+      "game_id": "401910220",
+      "home": "Detroit Pistons",
+      "away": "New Orleans Pelicans",
+      "tipoff_utc": "2026-12-31T00:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "Draft Kings",
+          "home_decimal": 1.251889,
+          "away_decimal": 4.13,
+          "home_american": -397,
+          "away_american": 313
+        }
+      ]
+    },
+    {
+      "game_id": "401910221",
+      "home": "Toronto Raptors",
+      "away": "Washington Wizards",
+      "tipoff_utc": "2026-12-31T00:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "Draft Kings",
+          "home_decimal": 1.321543,
+          "away_decimal": 3.52,
+          "home_american": -311,
+          "away_american": 252
+        }
+      ]
+    },
+    {
+      "game_id": "401910222",
+      "home": "Chicago Bulls",
+      "away": "Boston Celtics",
+      "tipoff_utc": "2026-12-31T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "Draft Kings",
+          "home_decimal": 5.45,
+          "away_decimal": 1.166667,
+          "home_american": 445,
+          "away_american": -600
+        }
+      ]
+    },
+    {
+      "game_id": "401910223",
+      "home": "Phoenix Suns",
+      "away": "Philadelphia 76ers",
+      "tipoff_utc": "2026-12-31T02:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "Draft Kings",
+          "home_decimal": 1.581395,
+          "away_decimal": 2.45,
+          "home_american": -172,
+          "away_american": 145
+        }
+      ]
+    },
+    {
+      "game_id": "401910224",
+      "home": "Utah Jazz",
+      "away": "New York Knicks",
+      "tipoff_utc": "2026-12-31T02:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "Draft Kings",
+          "home_decimal": 2.69,
+          "away_decimal": 1.492611,
+          "home_american": 169,
+          "away_american": -203
+        }
+      ]
+    },
+    {
+      "game_id": "401910225",
+      "home": "Golden State Warriors",
+      "away": "Houston Rockets",
+      "tipoff_utc": "2026-12-31T03:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "Draft Kings",
+          "home_decimal": 3.36,
+          "away_decimal": 1.344828,
+          "home_american": 236,
+          "away_american": -290
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}
