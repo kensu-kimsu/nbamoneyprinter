@@ -1,0 +1,228 @@
+{
+  "generated_at_utc": "2026-12-31T21:20:40.603662+00:00",
+  "model": "espn-rolling-logistic-v1",
+  "training_games": 450,
+  "fetch_errors": [],
+  "predictions": [
+    {
+      "prediction_id": "espn-baseline-401910231-20261231T212040Z",
+      "game_id": "401910231",
+      "home_team": "Sacramento Kings",
+      "away_team": "Brooklyn Nets",
+      "game_time_utc": "2026-12-31T23:00:00+00:00",
+      "predicted_at_utc": "2026-12-31T21:20:40.603662+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.371337,
+      "away_win_probability": 0.628663,
+      "predicted_winner": "Brooklyn Nets",
+      "feature_values": [
+        -0.2,
+        -0.495,
+        -0.01499999999999968,
+        1.0,
+        1.0
+      ],
+      "training_games": 450,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910232-20261231T212040Z",
+      "game_id": "401910232",
+      "home_team": "New Orleans Pelicans",
+      "away_team": "Los Angeles Lakers",
+      "game_time_utc": "2027-01-01T01:00:00+00:00",
+      "predicted_at_utc": "2026-12-31T21:20:40.603662+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.296107,
+      "away_win_probability": 0.703893,
+      "predicted_winner": "Los Angeles Lakers",
+      "feature_values": [
+        -0.6,
+        -0.485,
+        -0.6200000000000001,
+        1.0,
+        1.0
+      ],
+      "training_games": 450,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910233-20261231T212040Z",
+      "game_id": "401910233",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Miami Heat",
+      "game_time_utc": "2027-01-01T01:00:00+00:00",
+      "predicted_at_utc": "2026-12-31T21:20:40.603662+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.703112,
+      "away_win_probability": 0.296888,
+      "predicted_winner": "Oklahoma City Thunder",
+      "feature_values": [
+        0.30000000000000004,
+        0.69,
+        0.19500000000000028,
+        1.0,
+        1.0
+      ],
+      "training_games": 450,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910234-20261231T212040Z",
+      "game_id": "401910234",
+      "home_team": "Phoenix Suns",
+      "away_team": "New York Knicks",
+      "game_time_utc": "2027-01-01T02:00:00+00:00",
+      "predicted_at_utc": "2026-12-31T21:20:40.603662+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.565813,
+      "away_win_probability": 0.434187,
+      "predicted_winner": "Phoenix Suns",
+      "feature_values": [
+        0.19999999999999996,
+        0.05500000000000001,
+        0.2549999999999999,
+        1.0,
+        1.0
+      ],
+      "training_games": 450,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910235-20261231T212040Z",
+      "game_id": "401910235",
+      "home_team": "Washington Wizards",
+      "away_team": "San Antonio Spurs",
+      "game_time_utc": "2027-01-01T22:00:00+00:00",
+      "predicted_at_utc": "2026-12-31T21:20:40.603662+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.221288,
+      "away_win_probability": 0.778712,
+      "predicted_winner": "San Antonio Spurs",
+      "feature_values": [
+        -0.6000000000000001,
+        -0.97,
+        -0.2450000000000001,
+        1.0,
+        1.0
+      ],
+      "training_games": 450,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910236-20261231T212040Z",
+      "game_id": "401910236",
+      "home_team": "Detroit Pistons",
+      "away_team": "Orlando Magic",
+      "game_time_utc": "2027-01-02T00:30:00+00:00",
+      "predicted_at_utc": "2026-12-31T21:20:40.603662+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.430563,
+      "away_win_probability": 0.569437,
+      "predicted_winner": "Orlando Magic",
+      "feature_values": [
+        -0.09999999999999998,
+        -0.29500000000000004,
+        0.1349999999999998,
+        1.0,
+        1.0
+      ],
+      "training_games": 450,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910237-20261231T212040Z",
+      "game_id": "401910237",
+      "home_team": "Toronto Raptors",
+      "away_team": "LA Clippers",
+      "game_time_utc": "2027-01-02T00:30:00+00:00",
+      "predicted_at_utc": "2026-12-31T21:20:40.603662+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.641566,
+      "away_win_probability": 0.358434,
+      "predicted_winner": "Toronto Raptors",
+      "feature_values": [
+        0.30000000000000004,
+        0.33499999999999996,
+        -0.1800000000000006,
+        1.0,
+        1.0
+      ],
+      "training_games": 450,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910238-20261231T212040Z",
+      "game_id": "401910238",
+      "home_team": "Milwaukee Bucks",
+      "away_team": "Philadelphia 76ers",
+      "game_time_utc": "2027-01-02T01:00:00+00:00",
+      "predicted_at_utc": "2026-12-31T21:20:40.603662+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.325329,
+      "away_win_probability": 0.674671,
+      "predicted_winner": "Philadelphia 76ers",
+      "feature_values": [
+        -0.4,
+        -0.53,
+        -0.20999999999999996,
+        1.0,
+        1.0
+      ],
+      "training_games": 450,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910239-20261231T212040Z",
+      "game_id": "401910239",
+      "home_team": "Houston Rockets",
+      "away_team": "Dallas Mavericks",
+      "game_time_utc": "2027-01-02T01:30:00+00:00",
+      "predicted_at_utc": "2026-12-31T21:20:40.603662+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.349738,
+      "away_win_probability": 0.650262,
+      "predicted_winner": "Dallas Mavericks",
+      "feature_values": [
+        -0.4,
+        -0.395,
+        -0.3149999999999995,
+        1.0,
+        1.0
+      ],
+      "training_games": 450,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    },
+    {
+      "prediction_id": "espn-baseline-401910240-20261231T212040Z",
+      "game_id": "401910240",
+      "home_team": "Utah Jazz",
+      "away_team": "Boston Celtics",
+      "game_time_utc": "2027-01-02T02:30:00+00:00",
+      "predicted_at_utc": "2026-12-31T21:20:40.603662+00:00",
+      "model_version": "espn-rolling-logistic-v1",
+      "home_win_probability": 0.19415,
+      "away_win_probability": 0.80585,
+      "predicted_winner": "Boston Celtics",
+      "feature_values": [
+        -0.7,
+        -1.065,
+        -0.1949999999999994,
+        1.0,
+        1.0
+      ],
+      "training_games": 450,
+      "paper_bet": false,
+      "data_source": "ESPN unofficial scoreboard"
+    }
+  ]
+}
