@@ -1,0 +1,104 @@
+{
+  "captured_at_utc": "2027-01-01T21:40:56.125635+00:00",
+  "date_us_eastern": "2027-01-01",
+  "scheduled_future_games": 6,
+  "games_with_verified_team_side_odds": 6,
+  "games": [
+    {
+      "game_id": "401910235",
+      "home": "Washington Wizards",
+      "away": "San Antonio Spurs",
+      "tipoff_utc": "2027-01-01T22:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 5.12,
+          "away_decimal": 1.18315,
+          "home_american": 412,
+          "away_american": -546
+        }
+      ]
+    },
+    {
+      "game_id": "401910236",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "tipoff_utc": "2027-01-02T00:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.3861,
+          "away_decimal": 3.12,
+          "home_american": -259,
+          "away_american": 212
+        }
+      ]
+    },
+    {
+      "game_id": "401910237",
+      "home": "Toronto Raptors",
+      "away": "LA Clippers",
+      "tipoff_utc": "2027-01-02T00:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.26178,
+          "away_decimal": 4.02,
+          "home_american": -382,
+          "away_american": 302
+        }
+      ]
+    },
+    {
+      "game_id": "401910238",
+      "home": "Milwaukee Bucks",
+      "away": "Philadelphia 76ers",
+      "tipoff_utc": "2027-01-02T01:00:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 5.11,
+          "away_decimal": 1.183486,
+          "home_american": 411,
+          "away_american": -545
+        }
+      ]
+    },
+    {
+      "game_id": "401910239",
+      "home": "Houston Rockets",
+      "away": "Dallas Mavericks",
+      "tipoff_utc": "2027-01-02T01:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 1.140845,
+          "away_decimal": 6.1,
+          "home_american": -710,
+          "away_american": 510
+        }
+      ]
+    },
+    {
+      "game_id": "401910240",
+      "home": "Utah Jazz",
+      "away": "Boston Celtics",
+      "tipoff_utc": "2027-01-02T02:30:00+00:00",
+      "books": [
+        {
+          "bookmaker": "DraftKings",
+          "home_decimal": 3.42,
+          "away_decimal": 1.33557,
+          "home_american": 242,
+          "away_american": -298
+        }
+      ]
+    }
+  ],
+  "paper_bets_enabled": false,
+  "source": "ESPN + validated external snapshots",
+  "external_prices_added": 0,
+  "external_errors": [],
+  "missing_games": [],
+  "coverage_pct": 100.0
+}
