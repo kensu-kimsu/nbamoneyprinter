@@ -1,12 +1,12 @@
 {
   "starting_bankroll_aud": 100.0,
   "filtered_actual": {
-    "settled_bets": 27,
-    "wins": 10,
+    "settled_bets": 28,
+    "wins": 11,
     "losses": 17,
-    "profit_aud": -7.44,
-    "bankroll_aud": 92.56,
-    "open_bets": 1
+    "profit_aud": -6.72,
+    "bankroll_aud": 93.28,
+    "open_bets": 0
   },
   "all_ai_winners_hypothetical": {
     "total_predictions": 405,
