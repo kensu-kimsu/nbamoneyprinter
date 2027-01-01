@@ -394,10 +394,10 @@ game_id,game_time_utc,predicted_winner,actual_winner,result_status,bookmaker,odd
 401910228,2026-12-31T20:00:00+00:00,Cleveland Cavaliers,Cleveland Cavaliers,final,,,,,,,unpriced
 401910229,2026-12-31T20:00:00+00:00,Orlando Magic,Orlando Magic,final,,,,,,,unpriced
 401910230,2026-12-31T21:00:00+00:00,Denver Nuggets,Denver Nuggets,final,,,,,,,unpriced
-401910231,2026-12-31T23:00:00+00:00,Brooklyn Nets,,awaiting_final,DraftKings,2026-12-31T21:21:00.335162+00:00,1.507614,,,,awaiting_final
-401910232,2027-01-01T01:00:00+00:00,Los Angeles Lakers,,scheduled,DraftKings,2026-12-31T21:21:00.335162+00:00,1.176678,,,,awaiting_final
-401910233,2027-01-01T01:00:00+00:00,Oklahoma City Thunder,,scheduled,DraftKings,2026-12-31T21:21:00.335162+00:00,1.769231,,,,awaiting_final
-401910234,2027-01-01T02:00:00+00:00,Phoenix Suns,,scheduled,DraftKings,2026-12-31T21:21:00.335162+00:00,1.819672,,,,awaiting_final
+401910231,2026-12-31T23:00:00+00:00,Brooklyn Nets,Brooklyn Nets,final,DraftKings,2026-12-31T21:21:00.335162+00:00,1.507614,0.87,0.44,86.97,won
+401910232,2027-01-01T01:00:00+00:00,Los Angeles Lakers,,awaiting_final,DraftKings,2026-12-31T21:21:00.335162+00:00,1.176678,,,,awaiting_final
+401910233,2027-01-01T01:00:00+00:00,Oklahoma City Thunder,,awaiting_final,DraftKings,2026-12-31T21:21:00.335162+00:00,1.769231,,,,awaiting_final
+401910234,2027-01-01T02:00:00+00:00,Phoenix Suns,,awaiting_final,DraftKings,2026-12-31T21:21:00.335162+00:00,1.819672,,,,awaiting_final
 401910235,2027-01-01T22:00:00+00:00,San Antonio Spurs,,scheduled,,,,,,,unpriced
 401910236,2027-01-02T00:30:00+00:00,Orlando Magic,,scheduled,,,,,,,unpriced
 401910237,2027-01-02T00:30:00+00:00,Toronto Raptors,,scheduled,,,,,,,unpriced
