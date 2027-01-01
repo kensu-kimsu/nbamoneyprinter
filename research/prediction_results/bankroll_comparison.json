@@ -6,10 +6,10 @@
     "losses": 17,
     "profit_aud": -6.72,
     "bankroll_aud": 93.28,
-    "open_bets": 0
+    "open_bets": 1
   },
   "all_ai_winners_hypothetical": {
-    "total_predictions": 405,
+    "total_predictions": 415,
     "completed_games": 399,
     "priced_completed_games": 359,
     "completed_games_without_verified_odds": 40,
